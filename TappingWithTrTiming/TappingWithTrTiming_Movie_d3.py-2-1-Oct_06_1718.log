@@ -1,0 +1,2268 @@
+1.0553 	WARNING 	We strongly recommend you activate the PTB sound engine in PsychoPy prefs as the preferred audio engine. Its timing is vastly superior. Your prefs are currently set to use ['sounddevice', 'PTB', 'pyo', 'pygame'] (in that order).
+12.2440 	INFO 	---START PARAMETERS---
+12.2441 	INFO 	filename: TappingWithTrTiming_Movie_d3.py-2-1-Oct_06_1718
+12.2441 	INFO 	subject: 2
+12.2441 	INFO 	session: 1
+12.2441 	INFO 	date: Oct_06_1718
+12.2441 	INFO 	blockDur_TRs: 20
+12.2441 	INFO 	condition: TapRight
+12.2441 	INFO 	fixCrossPos: [0, 0]
+12.2442 	INFO 	fixCrossSize: 100
+12.2442 	INFO 	fullScreen: True
+12.2442 	INFO 	movieFolder: Images/
+12.2442 	INFO 	movieSize: (1600, 1000)
+12.2442 	INFO 	nBlocks: 68
+12.2442 	INFO 	promptDir: Text/
+12.2442 	INFO 	restDur_TRs: 20
+12.2442 	INFO 	screenColor: (128, 128, 128)
+12.2442 	INFO 	screenToShow: 0
+12.2442 	INFO 	skipPrompts: False
+12.2442 	INFO 	tStartup_TRs: 1
+12.2442 	INFO 	textHeight: 40
+12.2442 	INFO 	triggerKey: equal
+12.2442 	INFO 	---END PARAMETERS---
+13.0917 	INFO 	Loaded monitor calibration from ['2022_03_25 08:03']
+14.1951 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+14.1958 	EXP 	Created win = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([128, 128, 128]), colorSpace='rgb255', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fd3ed55f070>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x7fd38856aca0>, multiSample=False, name='win', numSamples=2, pos=[0.0, 0.0], screen=0, size=array([1920, 1200]), stencilBits=0, stereo=False, units='deg', useFBO=False, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+14.1960 	EXP 	win: mouseVisible = True
+14.2018 	EXP 	Created fixCross = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=False, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0, fillColor=array([0, 0, 0]), fillColorSpace='rgb', fillRGB=array([0, 0, 0]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1., -1., -1.]), lineWidth=3.0, name='fixCross', opacity=0.5, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), units='pix', vertices=ndarray(...), win=Window(...), windingRule=None)
+14.2022 	WARNING 	TextStim.alignHoriz is deprecated. Use alignText and anchorHoriz attributes instead
+14.2246 	EXP 	Created topMsg = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='topMsg', opacity=1.0, ori=0.0, pos=array([0. , 0.5]), rgb=UNKNOWN, text='aaa', units='norm', win=Window(...), wrapWidth=1.5)
+14.2247 	WARNING 	TextStim.alignHoriz is deprecated. Use alignText and anchorHoriz attributes instead
+14.2268 	EXP 	Created bottomMsg = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='bottomMsg', opacity=1.0, ori=0.0, pos=array([ 0. , -0.5]), rgb=UNKNOWN, text='bbb', units='norm', win=Window(...), wrapWidth=1.5)
+14.2990 	EXP 	Created Movie Frame 0 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_0.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 0', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.3640 	EXP 	Created Movie Frame 1 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_1.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 1', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.4234 	EXP 	Created Movie Frame 2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_2.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.4811 	EXP 	Created Movie Frame 3 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_3.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 3', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.5410 	EXP 	Created Movie Frame 4 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_4.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 4', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.5996 	EXP 	Created Movie Frame 5 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_5.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 5', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.6596 	EXP 	Created Movie Frame 6 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_6.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 6', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.7168 	EXP 	Created Movie Frame 7 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_7.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 7', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.7765 	EXP 	Created Movie Frame 8 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_8.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 8', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.8354 	EXP 	Created Movie Frame 9 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_9.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 9', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+14.8413 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=40.0, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([  0., 580.]), rgb=UNKNOWN, text='Tap along with the video.', units='pix', win=Window(...), wrapWidth=1600)
+14.8530 	WARNING 	t of last frame was 657.97ms (=1/1)
+14.8530 	EXP 	topMsg: height = 0.1
+14.8530 	EXP 	topMsg: height = 0.1
+14.8530 	EXP 	topMsg: text = 'You will see a movie of a finger tapping. When it is on the screen, try to BOTH hands to tap your fingers at the same times as the movie does. When the fixation cross appears, relax and stare at the cross.'
+14.8530 	EXP 	bottomMsg: height = 0.1
+14.8530 	EXP 	bottomMsg: height = 0.1
+14.8530 	EXP 	bottomMsg: text = 'The experiment will begin shortly'
+14.8530 	EXP 	Display Instructions1
+16.1850 	DATA 	Keypress: space
+16.1911 	WARNING 	t of last frame was 1338.09ms (=1/0)
+16.1911 	EXP 	topMsg: height = 0.1
+16.1911 	EXP 	topMsg: height = 0.1
+16.1911 	EXP 	topMsg: text = "Please don't move..."
+16.1911 	EXP 	bottomMsg: height = 0.1
+16.1911 	EXP 	bottomMsg: height = 0.1
+16.1911 	EXP 	bottomMsg: text = ''
+16.1911 	EXP 	PleaseDontMove
+152.3652 	DATA 	Keypress: equal
+152.3703 	WARNING 	t of last frame was 136179.21ms (=1/0)
+152.3703 	EXP 	Display Fixation
+153.3685 	DATA 	Keypress: equal
+153.3689 	EXP 	---START EXPERIMENT---
+153.3703 	WARNING 	t of last frame was 999.98ms (=1/1)
+153.3703 	EXP 	Display Fixation
+154.3665 	DATA 	Keypress: equal
+155.3677 	DATA 	Keypress: equal
+156.3642 	DATA 	Keypress: equal
+157.3639 	DATA 	Keypress: equal
+158.3643 	DATA 	Keypress: equal
+159.3640 	DATA 	Keypress: equal
+160.3642 	DATA 	Keypress: equal
+161.3644 	DATA 	Keypress: equal
+162.3642 	DATA 	Keypress: equal
+163.3645 	DATA 	Keypress: equal
+164.3641 	DATA 	Keypress: equal
+165.3645 	DATA 	Keypress: equal
+166.3640 	DATA 	Keypress: equal
+167.3643 	DATA 	Keypress: equal
+168.3643 	DATA 	Keypress: equal
+169.3643 	DATA 	Keypress: equal
+170.3645 	DATA 	Keypress: equal
+171.3643 	DATA 	Keypress: equal
+172.3640 	DATA 	Keypress: equal
+173.3645 	DATA 	Keypress: equal
+173.3687 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+173.4659 	EXP 	Display Frame 1
+173.5657 	EXP 	Display Frame 2
+173.6659 	EXP 	Display Frame 3
+173.7659 	EXP 	Display Frame 4
+173.8659 	EXP 	Display Frame 5
+173.9659 	EXP 	Display Frame 6
+174.0660 	EXP 	Display Frame 7
+174.1659 	EXP 	Display Frame 8
+174.2659 	EXP 	Display Frame 9
+174.3661 	DATA 	Keypress: equal
+174.3677 	EXP 	Display Frame 0
+174.4656 	EXP 	Display Frame 1
+174.5657 	EXP 	Display Frame 2
+174.6658 	EXP 	Display Frame 3
+174.7658 	EXP 	Display Frame 4
+174.8659 	EXP 	Display Frame 5
+174.9659 	EXP 	Display Frame 6
+175.0658 	EXP 	Display Frame 7
+175.1659 	EXP 	Display Frame 8
+175.2659 	EXP 	Display Frame 9
+175.3662 	DATA 	Keypress: equal
+175.3677 	EXP 	Display Frame 0
+175.4658 	EXP 	Display Frame 1
+175.5657 	EXP 	Display Frame 2
+175.6659 	EXP 	Display Frame 3
+175.7659 	EXP 	Display Frame 4
+175.8659 	EXP 	Display Frame 5
+175.9658 	EXP 	Display Frame 6
+176.0657 	EXP 	Display Frame 7
+176.1659 	EXP 	Display Frame 8
+176.2659 	EXP 	Display Frame 9
+176.3658 	DATA 	Keypress: equal
+176.3670 	EXP 	Display Frame 0
+176.4658 	EXP 	Display Frame 1
+176.5659 	EXP 	Display Frame 2
+176.6660 	EXP 	Display Frame 3
+176.7658 	EXP 	Display Frame 4
+176.8658 	EXP 	Display Frame 5
+176.9657 	EXP 	Display Frame 6
+177.0658 	EXP 	Display Frame 7
+177.1659 	EXP 	Display Frame 8
+177.2659 	EXP 	Display Frame 9
+177.3660 	DATA 	Keypress: equal
+177.3675 	EXP 	Display Frame 0
+177.4658 	EXP 	Display Frame 1
+177.5659 	EXP 	Display Frame 2
+177.6658 	EXP 	Display Frame 3
+177.7659 	EXP 	Display Frame 4
+177.8658 	EXP 	Display Frame 5
+177.9659 	EXP 	Display Frame 6
+178.0660 	EXP 	Display Frame 7
+178.1659 	EXP 	Display Frame 8
+178.2659 	EXP 	Display Frame 9
+178.3662 	DATA 	Keypress: equal
+178.3677 	EXP 	Display Frame 0
+178.4658 	EXP 	Display Frame 1
+178.5662 	EXP 	Display Frame 2
+178.6659 	EXP 	Display Frame 3
+178.7658 	EXP 	Display Frame 4
+178.8659 	EXP 	Display Frame 5
+178.9659 	EXP 	Display Frame 6
+179.0660 	EXP 	Display Frame 7
+179.1660 	EXP 	Display Frame 8
+179.2659 	EXP 	Display Frame 9
+179.3664 	DATA 	Keypress: equal
+179.3681 	EXP 	Display Frame 0
+179.4659 	EXP 	Display Frame 1
+179.5657 	EXP 	Display Frame 2
+179.6660 	EXP 	Display Frame 3
+179.7660 	EXP 	Display Frame 4
+179.8660 	EXP 	Display Frame 5
+179.9656 	EXP 	Display Frame 6
+180.0661 	EXP 	Display Frame 7
+180.1661 	EXP 	Display Frame 8
+180.2661 	EXP 	Display Frame 9
+180.3659 	DATA 	Keypress: equal
+180.3674 	EXP 	Display Frame 0
+180.4657 	EXP 	Display Frame 1
+180.5659 	EXP 	Display Frame 2
+180.6659 	EXP 	Display Frame 3
+180.7657 	EXP 	Display Frame 4
+180.8658 	EXP 	Display Frame 5
+180.9658 	EXP 	Display Frame 6
+181.0659 	EXP 	Display Frame 7
+181.1659 	EXP 	Display Frame 8
+181.2659 	EXP 	Display Frame 9
+181.3662 	DATA 	Keypress: equal
+181.3674 	EXP 	Display Frame 0
+181.4659 	EXP 	Display Frame 1
+181.5658 	EXP 	Display Frame 2
+181.6659 	EXP 	Display Frame 3
+181.7659 	EXP 	Display Frame 4
+181.8659 	EXP 	Display Frame 5
+181.9659 	EXP 	Display Frame 6
+182.0659 	EXP 	Display Frame 7
+182.1659 	EXP 	Display Frame 8
+182.2659 	EXP 	Display Frame 9
+182.3660 	DATA 	Keypress: equal
+182.3676 	EXP 	Display Frame 0
+182.4657 	EXP 	Display Frame 1
+182.5659 	EXP 	Display Frame 2
+182.6659 	EXP 	Display Frame 3
+182.7659 	EXP 	Display Frame 4
+182.8658 	EXP 	Display Frame 5
+182.9659 	EXP 	Display Frame 6
+183.0659 	EXP 	Display Frame 7
+183.1656 	EXP 	Display Frame 8
+183.2659 	EXP 	Display Frame 9
+183.3658 	DATA 	Keypress: equal
+183.3672 	EXP 	Display Frame 0
+183.4659 	EXP 	Display Frame 1
+183.5659 	EXP 	Display Frame 2
+183.6657 	EXP 	Display Frame 3
+183.7658 	EXP 	Display Frame 4
+183.8659 	EXP 	Display Frame 5
+183.9659 	EXP 	Display Frame 6
+184.0659 	EXP 	Display Frame 7
+184.1658 	EXP 	Display Frame 8
+184.2658 	EXP 	Display Frame 9
+184.3663 	DATA 	Keypress: equal
+184.3678 	EXP 	Display Frame 0
+184.4657 	EXP 	Display Frame 1
+184.5658 	EXP 	Display Frame 2
+184.6657 	EXP 	Display Frame 3
+184.7659 	EXP 	Display Frame 4
+184.8664 	EXP 	Display Frame 5
+184.9657 	EXP 	Display Frame 6
+185.0659 	EXP 	Display Frame 7
+185.1657 	EXP 	Display Frame 8
+185.2657 	EXP 	Display Frame 9
+185.3660 	DATA 	Keypress: equal
+185.3671 	EXP 	Display Frame 0
+185.4658 	EXP 	Display Frame 1
+185.5659 	EXP 	Display Frame 2
+185.6658 	EXP 	Display Frame 3
+185.7658 	EXP 	Display Frame 4
+185.8660 	EXP 	Display Frame 5
+185.9658 	EXP 	Display Frame 6
+186.0659 	EXP 	Display Frame 7
+186.1658 	EXP 	Display Frame 8
+186.2659 	EXP 	Display Frame 9
+186.3659 	DATA 	Keypress: equal
+186.3673 	EXP 	Display Frame 0
+186.4657 	EXP 	Display Frame 1
+186.5658 	EXP 	Display Frame 2
+186.6659 	EXP 	Display Frame 3
+186.7659 	EXP 	Display Frame 4
+186.8659 	EXP 	Display Frame 5
+186.9659 	EXP 	Display Frame 6
+187.0659 	EXP 	Display Frame 7
+187.1659 	EXP 	Display Frame 8
+187.2659 	EXP 	Display Frame 9
+187.3657 	DATA 	Keypress: equal
+187.3668 	EXP 	Display Frame 0
+187.4659 	EXP 	Display Frame 1
+187.5658 	EXP 	Display Frame 2
+187.6656 	EXP 	Display Frame 3
+187.7660 	EXP 	Display Frame 4
+187.8657 	EXP 	Display Frame 5
+187.9659 	EXP 	Display Frame 6
+188.0659 	EXP 	Display Frame 7
+188.1659 	EXP 	Display Frame 8
+188.2659 	EXP 	Display Frame 9
+188.3661 	DATA 	Keypress: equal
+188.3676 	EXP 	Display Frame 0
+188.4657 	EXP 	Display Frame 1
+188.5658 	EXP 	Display Frame 2
+188.6659 	EXP 	Display Frame 3
+188.7658 	EXP 	Display Frame 4
+188.8659 	EXP 	Display Frame 5
+188.9658 	EXP 	Display Frame 6
+189.0659 	EXP 	Display Frame 7
+189.1658 	EXP 	Display Frame 8
+189.2659 	EXP 	Display Frame 9
+189.3659 	DATA 	Keypress: equal
+189.3669 	EXP 	Display Frame 0
+189.4658 	EXP 	Display Frame 1
+189.5658 	EXP 	Display Frame 2
+189.6658 	EXP 	Display Frame 3
+189.7659 	EXP 	Display Frame 4
+189.8659 	EXP 	Display Frame 5
+189.9659 	EXP 	Display Frame 6
+190.0657 	EXP 	Display Frame 7
+190.1660 	EXP 	Display Frame 8
+190.2659 	EXP 	Display Frame 9
+190.3661 	DATA 	Keypress: equal
+190.3675 	EXP 	Display Frame 0
+190.4660 	EXP 	Display Frame 1
+190.5659 	EXP 	Display Frame 2
+190.6658 	EXP 	Display Frame 3
+190.7659 	EXP 	Display Frame 4
+190.8659 	EXP 	Display Frame 5
+190.9659 	EXP 	Display Frame 6
+191.0659 	EXP 	Display Frame 7
+191.1658 	EXP 	Display Frame 8
+191.2663 	EXP 	Display Frame 9
+191.3734 	EXP 	Display Frame 0
+191.3743 	DATA 	Keypress: equal
+191.4660 	EXP 	Display Frame 1
+191.5657 	EXP 	Display Frame 2
+191.6658 	EXP 	Display Frame 3
+191.7659 	EXP 	Display Frame 4
+191.8659 	EXP 	Display Frame 5
+191.9659 	EXP 	Display Frame 6
+192.0659 	EXP 	Display Frame 7
+192.1657 	EXP 	Display Frame 8
+192.2659 	EXP 	Display Frame 9
+192.3661 	DATA 	Keypress: equal
+192.3677 	EXP 	Display Frame 0
+192.4658 	EXP 	Display Frame 1
+192.5658 	EXP 	Display Frame 2
+192.6659 	EXP 	Display Frame 3
+192.7659 	EXP 	Display Frame 4
+192.8657 	EXP 	Display Frame 5
+192.9662 	EXP 	Display Frame 6
+193.0659 	EXP 	Display Frame 7
+193.1658 	EXP 	Display Frame 8
+193.2659 	EXP 	Display Frame 9
+193.3659 	DATA 	Keypress: equal
+193.3670 	EXP 	Display Frame 0
+193.3680 	EXP 	Display Fixation
+194.3643 	DATA 	Keypress: equal
+195.3642 	DATA 	Keypress: equal
+196.3644 	DATA 	Keypress: equal
+197.3646 	DATA 	Keypress: equal
+198.3646 	DATA 	Keypress: equal
+199.3644 	DATA 	Keypress: equal
+200.3642 	DATA 	Keypress: equal
+201.3643 	DATA 	Keypress: equal
+202.3646 	DATA 	Keypress: equal
+203.3645 	DATA 	Keypress: equal
+204.3645 	DATA 	Keypress: equal
+205.3644 	DATA 	Keypress: equal
+206.3642 	DATA 	Keypress: equal
+207.3645 	DATA 	Keypress: equal
+208.3647 	DATA 	Keypress: equal
+209.3644 	DATA 	Keypress: equal
+210.3644 	DATA 	Keypress: equal
+211.3649 	DATA 	Keypress: equal
+212.3645 	DATA 	Keypress: equal
+213.3648 	DATA 	Keypress: equal
+213.4662 	EXP 	Display Frame 1
+213.5661 	EXP 	Display Frame 2
+213.6661 	EXP 	Display Frame 3
+213.7662 	EXP 	Display Frame 4
+213.8662 	EXP 	Display Frame 5
+213.9662 	EXP 	Display Frame 6
+214.0662 	EXP 	Display Frame 7
+214.1662 	EXP 	Display Frame 8
+214.2662 	EXP 	Display Frame 9
+214.3666 	DATA 	Keypress: equal
+214.3681 	EXP 	Display Frame 0
+214.4660 	EXP 	Display Frame 1
+214.5662 	EXP 	Display Frame 2
+214.6662 	EXP 	Display Frame 3
+214.7662 	EXP 	Display Frame 4
+214.8662 	EXP 	Display Frame 5
+214.9662 	EXP 	Display Frame 6
+215.0662 	EXP 	Display Frame 7
+215.1662 	EXP 	Display Frame 8
+215.2662 	EXP 	Display Frame 9
+215.3660 	DATA 	Keypress: equal
+215.3671 	EXP 	Display Frame 0
+215.4662 	EXP 	Display Frame 1
+215.5661 	EXP 	Display Frame 2
+215.6662 	EXP 	Display Frame 3
+215.7662 	EXP 	Display Frame 4
+215.8662 	EXP 	Display Frame 5
+215.9662 	EXP 	Display Frame 6
+216.0662 	EXP 	Display Frame 7
+216.1662 	EXP 	Display Frame 8
+216.2662 	EXP 	Display Frame 9
+216.3662 	DATA 	Keypress: equal
+216.3676 	EXP 	Display Frame 0
+216.4661 	EXP 	Display Frame 1
+216.5662 	EXP 	Display Frame 2
+216.6667 	EXP 	Display Frame 3
+216.7661 	EXP 	Display Frame 4
+216.8662 	EXP 	Display Frame 5
+216.9661 	EXP 	Display Frame 6
+217.0662 	EXP 	Display Frame 7
+217.1662 	EXP 	Display Frame 8
+217.2662 	EXP 	Display Frame 9
+217.3666 	DATA 	Keypress: equal
+217.3681 	EXP 	Display Frame 0
+217.4660 	EXP 	Display Frame 1
+217.5663 	EXP 	Display Frame 2
+217.6660 	EXP 	Display Frame 3
+217.7662 	EXP 	Display Frame 4
+217.8662 	EXP 	Display Frame 5
+217.9662 	EXP 	Display Frame 6
+218.0673 	EXP 	Display Frame 7
+218.1662 	EXP 	Display Frame 8
+218.2661 	EXP 	Display Frame 9
+218.3663 	DATA 	Keypress: equal
+218.3677 	EXP 	Display Frame 0
+218.4661 	EXP 	Display Frame 1
+218.5661 	EXP 	Display Frame 2
+218.6662 	EXP 	Display Frame 3
+218.7662 	EXP 	Display Frame 4
+218.8662 	EXP 	Display Frame 5
+218.9662 	EXP 	Display Frame 6
+219.0662 	EXP 	Display Frame 7
+219.1662 	EXP 	Display Frame 8
+219.2662 	EXP 	Display Frame 9
+219.3661 	DATA 	Keypress: equal
+219.3674 	EXP 	Display Frame 0
+219.4660 	EXP 	Display Frame 1
+219.5662 	EXP 	Display Frame 2
+219.6664 	EXP 	Display Frame 3
+219.7663 	EXP 	Display Frame 4
+219.8665 	EXP 	Display Frame 5
+219.9664 	EXP 	Display Frame 6
+220.0665 	EXP 	Display Frame 7
+220.1666 	EXP 	Display Frame 8
+220.2665 	EXP 	Display Frame 9
+220.3665 	DATA 	Keypress: equal
+220.3677 	EXP 	Display Frame 0
+220.4662 	EXP 	Display Frame 1
+220.5661 	EXP 	Display Frame 2
+220.6662 	EXP 	Display Frame 3
+220.7662 	EXP 	Display Frame 4
+220.8662 	EXP 	Display Frame 5
+220.9662 	EXP 	Display Frame 6
+221.0662 	EXP 	Display Frame 7
+221.1662 	EXP 	Display Frame 8
+221.2663 	EXP 	Display Frame 9
+221.3663 	EXP 	Display Frame 0
+221.3670 	DATA 	Keypress: equal
+221.4660 	EXP 	Display Frame 1
+221.5662 	EXP 	Display Frame 2
+221.6662 	EXP 	Display Frame 3
+221.7662 	EXP 	Display Frame 4
+221.8662 	EXP 	Display Frame 5
+221.9660 	EXP 	Display Frame 6
+222.0661 	EXP 	Display Frame 7
+222.1661 	EXP 	Display Frame 8
+222.2662 	EXP 	Display Frame 9
+222.3662 	DATA 	Keypress: equal
+222.3678 	EXP 	Display Frame 0
+222.4663 	EXP 	Display Frame 1
+222.5662 	EXP 	Display Frame 2
+222.6663 	EXP 	Display Frame 3
+222.7662 	EXP 	Display Frame 4
+222.8663 	EXP 	Display Frame 5
+222.9665 	EXP 	Display Frame 6
+223.0661 	EXP 	Display Frame 7
+223.1660 	EXP 	Display Frame 8
+223.2663 	EXP 	Display Frame 9
+223.3661 	DATA 	Keypress: equal
+223.3672 	EXP 	Display Frame 0
+223.4662 	EXP 	Display Frame 1
+223.5661 	EXP 	Display Frame 2
+223.6660 	EXP 	Display Frame 3
+223.7662 	EXP 	Display Frame 4
+223.8662 	EXP 	Display Frame 5
+223.9662 	EXP 	Display Frame 6
+224.0662 	EXP 	Display Frame 7
+224.1663 	EXP 	Display Frame 8
+224.2660 	EXP 	Display Frame 9
+224.3666 	DATA 	Keypress: equal
+224.3682 	EXP 	Display Frame 0
+224.4660 	EXP 	Display Frame 1
+224.5662 	EXP 	Display Frame 2
+224.6662 	EXP 	Display Frame 3
+224.7662 	EXP 	Display Frame 4
+224.8662 	EXP 	Display Frame 5
+224.9663 	EXP 	Display Frame 6
+225.0661 	EXP 	Display Frame 7
+225.1663 	EXP 	Display Frame 8
+225.2662 	EXP 	Display Frame 9
+225.3661 	DATA 	Keypress: equal
+225.3675 	EXP 	Display Frame 0
+225.4662 	EXP 	Display Frame 1
+225.5662 	EXP 	Display Frame 2
+225.6662 	EXP 	Display Frame 3
+225.7662 	EXP 	Display Frame 4
+225.8662 	EXP 	Display Frame 5
+225.9662 	EXP 	Display Frame 6
+226.0662 	EXP 	Display Frame 7
+226.1660 	EXP 	Display Frame 8
+226.2662 	EXP 	Display Frame 9
+226.3662 	EXP 	Display Frame 0
+226.3671 	DATA 	Keypress: equal
+226.4662 	EXP 	Display Frame 1
+226.5661 	EXP 	Display Frame 2
+226.6662 	EXP 	Display Frame 3
+226.7661 	EXP 	Display Frame 4
+226.8662 	EXP 	Display Frame 5
+226.9662 	EXP 	Display Frame 6
+227.0662 	EXP 	Display Frame 7
+227.1662 	EXP 	Display Frame 8
+227.2662 	EXP 	Display Frame 9
+227.3660 	DATA 	Keypress: equal
+227.3672 	EXP 	Display Frame 0
+227.4661 	EXP 	Display Frame 1
+227.5662 	EXP 	Display Frame 2
+227.6662 	EXP 	Display Frame 3
+227.7662 	EXP 	Display Frame 4
+227.8662 	EXP 	Display Frame 5
+227.9662 	EXP 	Display Frame 6
+228.0661 	EXP 	Display Frame 7
+228.1662 	EXP 	Display Frame 8
+228.2661 	EXP 	Display Frame 9
+228.3665 	DATA 	Keypress: equal
+228.3681 	EXP 	Display Frame 0
+228.4660 	EXP 	Display Frame 1
+228.5660 	EXP 	Display Frame 2
+228.6662 	EXP 	Display Frame 3
+228.7660 	EXP 	Display Frame 4
+228.8661 	EXP 	Display Frame 5
+228.9662 	EXP 	Display Frame 6
+229.0662 	EXP 	Display Frame 7
+229.1662 	EXP 	Display Frame 8
+229.2662 	EXP 	Display Frame 9
+229.3667 	DATA 	Keypress: equal
+229.3685 	EXP 	Display Frame 0
+229.4660 	EXP 	Display Frame 1
+229.5661 	EXP 	Display Frame 2
+229.6662 	EXP 	Display Frame 3
+229.7661 	EXP 	Display Frame 4
+229.8662 	EXP 	Display Frame 5
+229.9662 	EXP 	Display Frame 6
+230.0663 	EXP 	Display Frame 7
+230.1662 	EXP 	Display Frame 8
+230.2661 	EXP 	Display Frame 9
+230.3660 	DATA 	Keypress: equal
+230.3673 	EXP 	Display Frame 0
+230.4664 	EXP 	Display Frame 1
+230.5662 	EXP 	Display Frame 2
+230.6662 	EXP 	Display Frame 3
+230.7662 	EXP 	Display Frame 4
+230.8662 	EXP 	Display Frame 5
+230.9660 	EXP 	Display Frame 6
+231.0662 	EXP 	Display Frame 7
+231.1662 	EXP 	Display Frame 8
+231.2662 	EXP 	Display Frame 9
+231.3666 	DATA 	Keypress: equal
+231.3681 	EXP 	Display Frame 0
+231.4660 	EXP 	Display Frame 1
+231.5660 	EXP 	Display Frame 2
+231.6662 	EXP 	Display Frame 3
+231.7662 	EXP 	Display Frame 4
+231.8662 	EXP 	Display Frame 5
+231.9661 	EXP 	Display Frame 6
+232.0662 	EXP 	Display Frame 7
+232.1659 	EXP 	Display Frame 8
+232.2662 	EXP 	Display Frame 9
+232.3664 	DATA 	Keypress: equal
+232.3679 	EXP 	Display Frame 0
+232.4661 	EXP 	Display Frame 1
+232.5662 	EXP 	Display Frame 2
+232.6661 	EXP 	Display Frame 3
+232.7662 	EXP 	Display Frame 4
+232.8662 	EXP 	Display Frame 5
+232.9662 	EXP 	Display Frame 6
+233.0661 	EXP 	Display Frame 7
+233.1662 	EXP 	Display Frame 8
+233.2662 	EXP 	Display Frame 9
+233.3662 	DATA 	Keypress: equal
+233.3674 	EXP 	Display Frame 0
+233.3684 	EXP 	Display Fixation
+234.3648 	DATA 	Keypress: equal
+235.3647 	DATA 	Keypress: equal
+236.3648 	DATA 	Keypress: equal
+237.3649 	DATA 	Keypress: equal
+238.3647 	DATA 	Keypress: equal
+239.3646 	DATA 	Keypress: equal
+240.3650 	DATA 	Keypress: equal
+241.3638 	DATA 	Keypress: equal
+242.3646 	DATA 	Keypress: equal
+243.3648 	DATA 	Keypress: equal
+244.3648 	DATA 	Keypress: equal
+245.3649 	DATA 	Keypress: equal
+246.3647 	DATA 	Keypress: equal
+247.3636 	DATA 	Keypress: equal
+248.3651 	DATA 	Keypress: equal
+249.3636 	DATA 	Keypress: equal
+250.3639 	DATA 	Keypress: equal
+251.3638 	DATA 	Keypress: equal
+252.3639 	DATA 	Keypress: equal
+253.3638 	DATA 	Keypress: equal
+253.4652 	EXP 	Display Frame 1
+253.5651 	EXP 	Display Frame 2
+253.6653 	EXP 	Display Frame 3
+253.7652 	EXP 	Display Frame 4
+253.8653 	EXP 	Display Frame 5
+253.9653 	EXP 	Display Frame 6
+254.0655 	EXP 	Display Frame 7
+254.1652 	EXP 	Display Frame 8
+254.2653 	EXP 	Display Frame 9
+254.3653 	EXP 	Display Frame 0
+254.3666 	DATA 	Keypress: equal
+254.4652 	EXP 	Display Frame 1
+254.5652 	EXP 	Display Frame 2
+254.6656 	EXP 	Display Frame 3
+254.7651 	EXP 	Display Frame 4
+254.8651 	EXP 	Display Frame 5
+254.9653 	EXP 	Display Frame 6
+255.0654 	EXP 	Display Frame 7
+255.1652 	EXP 	Display Frame 8
+255.2652 	EXP 	Display Frame 9
+255.3654 	DATA 	Keypress: equal
+255.3666 	EXP 	Display Frame 0
+255.4653 	EXP 	Display Frame 1
+255.5653 	EXP 	Display Frame 2
+255.6651 	EXP 	Display Frame 3
+255.7651 	EXP 	Display Frame 4
+255.8653 	EXP 	Display Frame 5
+255.9652 	EXP 	Display Frame 6
+256.0653 	EXP 	Display Frame 7
+256.1653 	EXP 	Display Frame 8
+256.2652 	EXP 	Display Frame 9
+256.3654 	DATA 	Keypress: equal
+256.3666 	EXP 	Display Frame 0
+256.4654 	EXP 	Display Frame 1
+256.5652 	EXP 	Display Frame 2
+256.6652 	EXP 	Display Frame 3
+256.7653 	EXP 	Display Frame 4
+256.8650 	EXP 	Display Frame 5
+256.9653 	EXP 	Display Frame 6
+257.0653 	EXP 	Display Frame 7
+257.1653 	EXP 	Display Frame 8
+257.2652 	EXP 	Display Frame 9
+257.3651 	DATA 	Keypress: equal
+257.3665 	EXP 	Display Frame 0
+257.4651 	EXP 	Display Frame 1
+257.5652 	EXP 	Display Frame 2
+257.6652 	EXP 	Display Frame 3
+257.7652 	EXP 	Display Frame 4
+257.8652 	EXP 	Display Frame 5
+257.9652 	EXP 	Display Frame 6
+258.0653 	EXP 	Display Frame 7
+258.1653 	EXP 	Display Frame 8
+258.2655 	EXP 	Display Frame 9
+258.3652 	DATA 	Keypress: equal
+258.3663 	EXP 	Display Frame 0
+258.4652 	EXP 	Display Frame 1
+258.5653 	EXP 	Display Frame 2
+258.6654 	EXP 	Display Frame 3
+258.7654 	EXP 	Display Frame 4
+258.8655 	EXP 	Display Frame 5
+258.9655 	EXP 	Display Frame 6
+259.0655 	EXP 	Display Frame 7
+259.1654 	EXP 	Display Frame 8
+259.2654 	EXP 	Display Frame 9
+259.3655 	DATA 	Keypress: equal
+259.3667 	EXP 	Display Frame 0
+259.4652 	EXP 	Display Frame 1
+259.5652 	EXP 	Display Frame 2
+259.6653 	EXP 	Display Frame 3
+259.7652 	EXP 	Display Frame 4
+259.8653 	EXP 	Display Frame 5
+259.9652 	EXP 	Display Frame 6
+260.0653 	EXP 	Display Frame 7
+260.1653 	EXP 	Display Frame 8
+260.2653 	EXP 	Display Frame 9
+260.3652 	DATA 	Keypress: equal
+260.3666 	EXP 	Display Frame 0
+260.4652 	EXP 	Display Frame 1
+260.5651 	EXP 	Display Frame 2
+260.6651 	EXP 	Display Frame 3
+260.7652 	EXP 	Display Frame 4
+260.8653 	EXP 	Display Frame 5
+260.9652 	EXP 	Display Frame 6
+261.0653 	EXP 	Display Frame 7
+261.1652 	EXP 	Display Frame 8
+261.2652 	EXP 	Display Frame 9
+261.3653 	EXP 	Display Frame 0
+261.3664 	DATA 	Keypress: equal
+261.4651 	EXP 	Display Frame 1
+261.5652 	EXP 	Display Frame 2
+261.6652 	EXP 	Display Frame 3
+261.7653 	EXP 	Display Frame 4
+261.8653 	EXP 	Display Frame 5
+261.9652 	EXP 	Display Frame 6
+262.0653 	EXP 	Display Frame 7
+262.1653 	EXP 	Display Frame 8
+262.2652 	EXP 	Display Frame 9
+262.3649 	DATA 	Keypress: equal
+262.3660 	EXP 	Display Frame 0
+262.4651 	EXP 	Display Frame 1
+262.5652 	EXP 	Display Frame 2
+262.6653 	EXP 	Display Frame 3
+262.7652 	EXP 	Display Frame 4
+262.8652 	EXP 	Display Frame 5
+262.9652 	EXP 	Display Frame 6
+263.0652 	EXP 	Display Frame 7
+263.1652 	EXP 	Display Frame 8
+263.2651 	EXP 	Display Frame 9
+263.3652 	DATA 	Keypress: equal
+263.3665 	EXP 	Display Frame 0
+263.4652 	EXP 	Display Frame 1
+263.5652 	EXP 	Display Frame 2
+263.6652 	EXP 	Display Frame 3
+263.7652 	EXP 	Display Frame 4
+263.8652 	EXP 	Display Frame 5
+263.9653 	EXP 	Display Frame 6
+264.0652 	EXP 	Display Frame 7
+264.1652 	EXP 	Display Frame 8
+264.2652 	EXP 	Display Frame 9
+264.3650 	DATA 	Keypress: equal
+264.3663 	EXP 	Display Frame 0
+264.4651 	EXP 	Display Frame 1
+264.5653 	EXP 	Display Frame 2
+264.6652 	EXP 	Display Frame 3
+264.7653 	EXP 	Display Frame 4
+264.8653 	EXP 	Display Frame 5
+264.9652 	EXP 	Display Frame 6
+265.0653 	EXP 	Display Frame 7
+265.1653 	EXP 	Display Frame 8
+265.2652 	EXP 	Display Frame 9
+265.3653 	DATA 	Keypress: equal
+265.3668 	EXP 	Display Frame 0
+265.4652 	EXP 	Display Frame 1
+265.5652 	EXP 	Display Frame 2
+265.6653 	EXP 	Display Frame 3
+265.7653 	EXP 	Display Frame 4
+265.8653 	EXP 	Display Frame 5
+265.9653 	EXP 	Display Frame 6
+266.0653 	EXP 	Display Frame 7
+266.1651 	EXP 	Display Frame 8
+266.2652 	EXP 	Display Frame 9
+266.3653 	DATA 	Keypress: equal
+266.3666 	EXP 	Display Frame 0
+266.4652 	EXP 	Display Frame 1
+266.5652 	EXP 	Display Frame 2
+266.6654 	EXP 	Display Frame 3
+266.7652 	EXP 	Display Frame 4
+266.8657 	EXP 	Display Frame 5
+266.9650 	EXP 	Display Frame 6
+267.0651 	EXP 	Display Frame 7
+267.1653 	EXP 	Display Frame 8
+267.2653 	EXP 	Display Frame 9
+267.3652 	EXP 	Display Frame 0
+267.3666 	DATA 	Keypress: equal
+267.4653 	EXP 	Display Frame 1
+267.5652 	EXP 	Display Frame 2
+267.6652 	EXP 	Display Frame 3
+267.7653 	EXP 	Display Frame 4
+267.8653 	EXP 	Display Frame 5
+267.9653 	EXP 	Display Frame 6
+268.0652 	EXP 	Display Frame 7
+268.1652 	EXP 	Display Frame 8
+268.2651 	EXP 	Display Frame 9
+268.3651 	DATA 	Keypress: equal
+268.3662 	EXP 	Display Frame 0
+268.4653 	EXP 	Display Frame 1
+268.5652 	EXP 	Display Frame 2
+268.6653 	EXP 	Display Frame 3
+268.7652 	EXP 	Display Frame 4
+268.8652 	EXP 	Display Frame 5
+268.9652 	EXP 	Display Frame 6
+269.0652 	EXP 	Display Frame 7
+269.1653 	EXP 	Display Frame 8
+269.2653 	EXP 	Display Frame 9
+269.3654 	DATA 	Keypress: equal
+269.3667 	EXP 	Display Frame 0
+269.4652 	EXP 	Display Frame 1
+269.5652 	EXP 	Display Frame 2
+269.6652 	EXP 	Display Frame 3
+269.7653 	EXP 	Display Frame 4
+269.8653 	EXP 	Display Frame 5
+269.9653 	EXP 	Display Frame 6
+270.0653 	EXP 	Display Frame 7
+270.1653 	EXP 	Display Frame 8
+270.2653 	EXP 	Display Frame 9
+270.3651 	DATA 	Keypress: equal
+270.3664 	EXP 	Display Frame 0
+270.4652 	EXP 	Display Frame 1
+270.5652 	EXP 	Display Frame 2
+270.6652 	EXP 	Display Frame 3
+270.7651 	EXP 	Display Frame 4
+270.8652 	EXP 	Display Frame 5
+270.9651 	EXP 	Display Frame 6
+271.0652 	EXP 	Display Frame 7
+271.1653 	EXP 	Display Frame 8
+271.2653 	EXP 	Display Frame 9
+271.3656 	DATA 	Keypress: equal
+271.3671 	EXP 	Display Frame 0
+271.4652 	EXP 	Display Frame 1
+271.5651 	EXP 	Display Frame 2
+271.6652 	EXP 	Display Frame 3
+271.7651 	EXP 	Display Frame 4
+271.8652 	EXP 	Display Frame 5
+271.9652 	EXP 	Display Frame 6
+272.0653 	EXP 	Display Frame 7
+272.1652 	EXP 	Display Frame 8
+272.2652 	EXP 	Display Frame 9
+272.3655 	DATA 	Keypress: equal
+272.3671 	EXP 	Display Frame 0
+272.4652 	EXP 	Display Frame 1
+272.5655 	EXP 	Display Frame 2
+272.6651 	EXP 	Display Frame 3
+272.7651 	EXP 	Display Frame 4
+272.8652 	EXP 	Display Frame 5
+272.9652 	EXP 	Display Frame 6
+273.0652 	EXP 	Display Frame 7
+273.1654 	EXP 	Display Frame 8
+273.2651 	EXP 	Display Frame 9
+273.3653 	DATA 	Keypress: equal
+273.3666 	EXP 	Display Frame 0
+273.3680 	EXP 	Display Fixation
+274.3639 	DATA 	Keypress: equal
+275.3639 	DATA 	Keypress: equal
+276.3638 	DATA 	Keypress: equal
+277.3640 	DATA 	Keypress: equal
+278.3641 	DATA 	Keypress: equal
+279.3641 	DATA 	Keypress: equal
+280.3641 	DATA 	Keypress: equal
+281.3642 	DATA 	Keypress: equal
+282.3642 	DATA 	Keypress: equal
+283.3641 	DATA 	Keypress: equal
+284.3641 	DATA 	Keypress: equal
+285.3641 	DATA 	Keypress: equal
+286.3641 	DATA 	Keypress: equal
+287.3640 	DATA 	Keypress: equal
+288.3640 	DATA 	Keypress: equal
+289.3640 	DATA 	Keypress: equal
+290.3640 	DATA 	Keypress: equal
+291.3642 	DATA 	Keypress: equal
+292.3643 	DATA 	Keypress: equal
+293.3639 	DATA 	Keypress: equal
+293.4654 	EXP 	Display Frame 1
+293.5652 	EXP 	Display Frame 2
+293.6651 	EXP 	Display Frame 3
+293.7654 	EXP 	Display Frame 4
+293.8653 	EXP 	Display Frame 5
+293.9654 	EXP 	Display Frame 6
+294.0654 	EXP 	Display Frame 7
+294.1653 	EXP 	Display Frame 8
+294.2653 	EXP 	Display Frame 9
+294.3653 	EXP 	Display Frame 0
+294.3666 	DATA 	Keypress: equal
+294.4653 	EXP 	Display Frame 1
+294.5651 	EXP 	Display Frame 2
+294.6653 	EXP 	Display Frame 3
+294.7653 	EXP 	Display Frame 4
+294.8653 	EXP 	Display Frame 5
+294.9651 	EXP 	Display Frame 6
+295.0654 	EXP 	Display Frame 7
+295.1653 	EXP 	Display Frame 8
+295.2653 	EXP 	Display Frame 9
+295.3654 	EXP 	Display Frame 0
+295.3668 	DATA 	Keypress: equal
+295.4652 	EXP 	Display Frame 1
+295.5652 	EXP 	Display Frame 2
+295.6652 	EXP 	Display Frame 3
+295.7653 	EXP 	Display Frame 4
+295.8653 	EXP 	Display Frame 5
+295.9653 	EXP 	Display Frame 6
+296.0653 	EXP 	Display Frame 7
+296.1653 	EXP 	Display Frame 8
+296.2654 	EXP 	Display Frame 9
+296.3651 	DATA 	Keypress: equal
+296.3661 	EXP 	Display Frame 0
+296.4653 	EXP 	Display Frame 1
+296.5653 	EXP 	Display Frame 2
+296.6653 	EXP 	Display Frame 3
+296.7653 	EXP 	Display Frame 4
+296.8653 	EXP 	Display Frame 5
+296.9653 	EXP 	Display Frame 6
+297.0654 	EXP 	Display Frame 7
+297.1653 	EXP 	Display Frame 8
+297.2653 	EXP 	Display Frame 9
+297.3653 	DATA 	Keypress: equal
+297.3666 	EXP 	Display Frame 0
+297.4652 	EXP 	Display Frame 1
+297.5653 	EXP 	Display Frame 2
+297.6651 	EXP 	Display Frame 3
+297.7654 	EXP 	Display Frame 4
+297.8654 	EXP 	Display Frame 5
+297.9653 	EXP 	Display Frame 6
+298.0654 	EXP 	Display Frame 7
+298.1652 	EXP 	Display Frame 8
+298.2653 	EXP 	Display Frame 9
+298.3655 	DATA 	Keypress: equal
+298.3669 	EXP 	Display Frame 0
+298.4655 	EXP 	Display Frame 1
+298.5653 	EXP 	Display Frame 2
+298.6651 	EXP 	Display Frame 3
+298.7653 	EXP 	Display Frame 4
+298.8653 	EXP 	Display Frame 5
+298.9653 	EXP 	Display Frame 6
+299.0651 	EXP 	Display Frame 7
+299.1655 	EXP 	Display Frame 8
+299.2656 	EXP 	Display Frame 9
+299.3655 	EXP 	Display Frame 0
+299.3668 	DATA 	Keypress: equal
+299.4653 	EXP 	Display Frame 1
+299.5653 	EXP 	Display Frame 2
+299.6656 	EXP 	Display Frame 3
+299.7652 	EXP 	Display Frame 4
+299.8654 	EXP 	Display Frame 5
+299.9653 	EXP 	Display Frame 6
+300.0654 	EXP 	Display Frame 7
+300.1655 	EXP 	Display Frame 8
+300.2654 	EXP 	Display Frame 9
+300.3652 	DATA 	Keypress: equal
+300.3663 	EXP 	Display Frame 0
+300.4651 	EXP 	Display Frame 1
+300.5653 	EXP 	Display Frame 2
+300.6653 	EXP 	Display Frame 3
+300.7652 	EXP 	Display Frame 4
+300.8653 	EXP 	Display Frame 5
+300.9653 	EXP 	Display Frame 6
+301.0653 	EXP 	Display Frame 7
+301.1654 	EXP 	Display Frame 8
+301.2654 	EXP 	Display Frame 9
+301.3658 	DATA 	Keypress: equal
+301.3669 	EXP 	Display Frame 0
+301.4653 	EXP 	Display Frame 1
+301.5653 	EXP 	Display Frame 2
+301.6653 	EXP 	Display Frame 3
+301.7654 	EXP 	Display Frame 4
+301.8653 	EXP 	Display Frame 5
+301.9654 	EXP 	Display Frame 6
+302.0654 	EXP 	Display Frame 7
+302.1653 	EXP 	Display Frame 8
+302.2653 	EXP 	Display Frame 9
+302.3654 	EXP 	Display Frame 0
+302.3661 	DATA 	Keypress: equal
+302.4653 	EXP 	Display Frame 1
+302.5653 	EXP 	Display Frame 2
+302.6654 	EXP 	Display Frame 3
+302.7654 	EXP 	Display Frame 4
+302.8653 	EXP 	Display Frame 5
+302.9651 	EXP 	Display Frame 6
+303.0654 	EXP 	Display Frame 7
+303.1653 	EXP 	Display Frame 8
+303.2653 	EXP 	Display Frame 9
+303.3652 	DATA 	Keypress: equal
+303.3665 	EXP 	Display Frame 0
+303.4653 	EXP 	Display Frame 1
+303.5651 	EXP 	Display Frame 2
+303.6652 	EXP 	Display Frame 3
+303.7653 	EXP 	Display Frame 4
+303.8653 	EXP 	Display Frame 5
+303.9653 	EXP 	Display Frame 6
+304.0654 	EXP 	Display Frame 7
+304.1654 	EXP 	Display Frame 8
+304.2653 	EXP 	Display Frame 9
+304.3653 	EXP 	Display Frame 0
+304.3667 	DATA 	Keypress: equal
+304.4651 	EXP 	Display Frame 1
+304.5652 	EXP 	Display Frame 2
+304.6651 	EXP 	Display Frame 3
+304.7653 	EXP 	Display Frame 4
+304.8653 	EXP 	Display Frame 5
+304.9653 	EXP 	Display Frame 6
+305.0651 	EXP 	Display Frame 7
+305.1654 	EXP 	Display Frame 8
+305.2653 	EXP 	Display Frame 9
+305.3653 	EXP 	Display Frame 0
+305.3665 	DATA 	Keypress: equal
+305.4653 	EXP 	Display Frame 1
+305.5652 	EXP 	Display Frame 2
+305.6653 	EXP 	Display Frame 3
+305.7653 	EXP 	Display Frame 4
+305.8653 	EXP 	Display Frame 5
+305.9653 	EXP 	Display Frame 6
+306.0658 	EXP 	Display Frame 7
+306.1651 	EXP 	Display Frame 8
+306.2652 	EXP 	Display Frame 9
+306.3654 	DATA 	Keypress: equal
+306.3666 	EXP 	Display Frame 0
+306.4653 	EXP 	Display Frame 1
+306.5653 	EXP 	Display Frame 2
+306.6654 	EXP 	Display Frame 3
+306.7653 	EXP 	Display Frame 4
+306.8654 	EXP 	Display Frame 5
+306.9653 	EXP 	Display Frame 6
+307.0653 	EXP 	Display Frame 7
+307.1653 	EXP 	Display Frame 8
+307.2654 	EXP 	Display Frame 9
+307.3656 	EXP 	Display Frame 0
+307.3670 	DATA 	Keypress: equal
+307.4651 	EXP 	Display Frame 1
+307.5652 	EXP 	Display Frame 2
+307.6653 	EXP 	Display Frame 3
+307.7654 	EXP 	Display Frame 4
+307.8651 	EXP 	Display Frame 5
+307.9653 	EXP 	Display Frame 6
+308.0653 	EXP 	Display Frame 7
+308.1653 	EXP 	Display Frame 8
+308.2653 	EXP 	Display Frame 9
+308.3653 	EXP 	Display Frame 0
+308.3665 	DATA 	Keypress: equal
+308.4651 	EXP 	Display Frame 1
+308.5652 	EXP 	Display Frame 2
+308.6653 	EXP 	Display Frame 3
+308.7652 	EXP 	Display Frame 4
+308.8653 	EXP 	Display Frame 5
+308.9652 	EXP 	Display Frame 6
+309.0653 	EXP 	Display Frame 7
+309.1653 	EXP 	Display Frame 8
+309.2653 	EXP 	Display Frame 9
+309.3651 	DATA 	Keypress: equal
+309.3662 	EXP 	Display Frame 0
+309.4651 	EXP 	Display Frame 1
+309.5653 	EXP 	Display Frame 2
+309.6653 	EXP 	Display Frame 3
+309.7653 	EXP 	Display Frame 4
+309.8654 	EXP 	Display Frame 5
+309.9653 	EXP 	Display Frame 6
+310.0653 	EXP 	Display Frame 7
+310.1653 	EXP 	Display Frame 8
+310.2653 	EXP 	Display Frame 9
+310.3651 	DATA 	Keypress: equal
+310.3665 	EXP 	Display Frame 0
+310.4651 	EXP 	Display Frame 1
+310.5653 	EXP 	Display Frame 2
+310.6653 	EXP 	Display Frame 3
+310.7653 	EXP 	Display Frame 4
+310.8653 	EXP 	Display Frame 5
+310.9653 	EXP 	Display Frame 6
+311.0654 	EXP 	Display Frame 7
+311.1653 	EXP 	Display Frame 8
+311.2651 	EXP 	Display Frame 9
+311.3653 	EXP 	Display Frame 0
+311.3664 	DATA 	Keypress: equal
+311.4651 	EXP 	Display Frame 1
+311.5653 	EXP 	Display Frame 2
+311.6653 	EXP 	Display Frame 3
+311.7653 	EXP 	Display Frame 4
+311.8654 	EXP 	Display Frame 5
+311.9653 	EXP 	Display Frame 6
+312.0654 	EXP 	Display Frame 7
+312.1653 	EXP 	Display Frame 8
+312.2653 	EXP 	Display Frame 9
+312.3658 	EXP 	Display Frame 0
+312.3671 	DATA 	Keypress: equal
+312.4652 	EXP 	Display Frame 1
+312.5652 	EXP 	Display Frame 2
+312.6654 	EXP 	Display Frame 3
+312.7653 	EXP 	Display Frame 4
+312.8654 	EXP 	Display Frame 5
+312.9654 	EXP 	Display Frame 6
+313.0654 	EXP 	Display Frame 7
+313.1653 	EXP 	Display Frame 8
+313.2654 	EXP 	Display Frame 9
+313.3650 	DATA 	Keypress: equal
+313.3664 	EXP 	Display Frame 0
+313.3675 	EXP 	Display Fixation
+314.3644 	DATA 	Keypress: equal
+315.3642 	DATA 	Keypress: equal
+316.3641 	DATA 	Keypress: equal
+317.3643 	DATA 	Keypress: equal
+318.3643 	DATA 	Keypress: equal
+319.3644 	DATA 	Keypress: equal
+320.3645 	DATA 	Keypress: equal
+321.3640 	DATA 	Keypress: equal
+322.3642 	DATA 	Keypress: equal
+323.3642 	DATA 	Keypress: equal
+324.3644 	DATA 	Keypress: equal
+325.3644 	DATA 	Keypress: equal
+326.3634 	DATA 	Keypress: equal
+327.3643 	DATA 	Keypress: equal
+328.3640 	DATA 	Keypress: equal
+329.3644 	DATA 	Keypress: equal
+330.3643 	DATA 	Keypress: equal
+331.3645 	DATA 	Keypress: equal
+332.3644 	DATA 	Keypress: equal
+333.3642 	DATA 	Keypress: equal
+333.4654 	EXP 	Display Frame 1
+333.5653 	EXP 	Display Frame 2
+333.6653 	EXP 	Display Frame 3
+333.7653 	EXP 	Display Frame 4
+333.8654 	EXP 	Display Frame 5
+333.9654 	EXP 	Display Frame 6
+334.0655 	EXP 	Display Frame 7
+334.1654 	EXP 	Display Frame 8
+334.2654 	EXP 	Display Frame 9
+334.3656 	EXP 	Display Frame 0
+334.3670 	DATA 	Keypress: equal
+334.4652 	EXP 	Display Frame 1
+334.5653 	EXP 	Display Frame 2
+334.6654 	EXP 	Display Frame 3
+334.7655 	EXP 	Display Frame 4
+334.8655 	EXP 	Display Frame 5
+334.9652 	EXP 	Display Frame 6
+335.0655 	EXP 	Display Frame 7
+335.1654 	EXP 	Display Frame 8
+335.2654 	EXP 	Display Frame 9
+335.3654 	EXP 	Display Frame 0
+335.3667 	DATA 	Keypress: equal
+335.4653 	EXP 	Display Frame 1
+335.5653 	EXP 	Display Frame 2
+335.6653 	EXP 	Display Frame 3
+335.7654 	EXP 	Display Frame 4
+335.8654 	EXP 	Display Frame 5
+335.9654 	EXP 	Display Frame 6
+336.0654 	EXP 	Display Frame 7
+336.1654 	EXP 	Display Frame 8
+336.2654 	EXP 	Display Frame 9
+336.3654 	EXP 	Display Frame 0
+336.3665 	DATA 	Keypress: equal
+336.4659 	EXP 	Display Frame 1
+336.5653 	EXP 	Display Frame 2
+336.6654 	EXP 	Display Frame 3
+336.7654 	EXP 	Display Frame 4
+336.8654 	EXP 	Display Frame 5
+336.9654 	EXP 	Display Frame 6
+337.0654 	EXP 	Display Frame 7
+337.1652 	EXP 	Display Frame 8
+337.2654 	EXP 	Display Frame 9
+337.3654 	DATA 	Keypress: equal
+337.3667 	EXP 	Display Frame 0
+337.4652 	EXP 	Display Frame 1
+337.5654 	EXP 	Display Frame 2
+337.6654 	EXP 	Display Frame 3
+337.7657 	EXP 	Display Frame 4
+337.8652 	EXP 	Display Frame 5
+337.9653 	EXP 	Display Frame 6
+338.0654 	EXP 	Display Frame 7
+338.1655 	EXP 	Display Frame 8
+338.2654 	EXP 	Display Frame 9
+338.3654 	EXP 	Display Frame 0
+338.3667 	DATA 	Keypress: equal
+338.4654 	EXP 	Display Frame 1
+338.5652 	EXP 	Display Frame 2
+338.6658 	EXP 	Display Frame 3
+338.7654 	EXP 	Display Frame 4
+338.8654 	EXP 	Display Frame 5
+338.9654 	EXP 	Display Frame 6
+339.0654 	EXP 	Display Frame 7
+339.1654 	EXP 	Display Frame 8
+339.2654 	EXP 	Display Frame 9
+339.3657 	EXP 	Display Frame 0
+339.3671 	DATA 	Keypress: equal
+339.4653 	EXP 	Display Frame 1
+339.5654 	EXP 	Display Frame 2
+339.6654 	EXP 	Display Frame 3
+339.7652 	EXP 	Display Frame 4
+339.8654 	EXP 	Display Frame 5
+339.9654 	EXP 	Display Frame 6
+340.0654 	EXP 	Display Frame 7
+340.1655 	EXP 	Display Frame 8
+340.2654 	EXP 	Display Frame 9
+340.3655 	EXP 	Display Frame 0
+340.3664 	DATA 	Keypress: equal
+340.4654 	EXP 	Display Frame 1
+340.5653 	EXP 	Display Frame 2
+340.6654 	EXP 	Display Frame 3
+340.7652 	EXP 	Display Frame 4
+340.8653 	EXP 	Display Frame 5
+340.9654 	EXP 	Display Frame 6
+341.0655 	EXP 	Display Frame 7
+341.1654 	EXP 	Display Frame 8
+341.2652 	EXP 	Display Frame 9
+341.3654 	EXP 	Display Frame 0
+341.3668 	DATA 	Keypress: equal
+341.4655 	EXP 	Display Frame 1
+341.5652 	EXP 	Display Frame 2
+341.6654 	EXP 	Display Frame 3
+341.7654 	EXP 	Display Frame 4
+341.8655 	EXP 	Display Frame 5
+341.9654 	EXP 	Display Frame 6
+342.0654 	EXP 	Display Frame 7
+342.1654 	EXP 	Display Frame 8
+342.2654 	EXP 	Display Frame 9
+342.3654 	EXP 	Display Frame 0
+342.3664 	DATA 	Keypress: equal
+342.4654 	EXP 	Display Frame 1
+342.5654 	EXP 	Display Frame 2
+342.6654 	EXP 	Display Frame 3
+342.7654 	EXP 	Display Frame 4
+342.8655 	EXP 	Display Frame 5
+342.9654 	EXP 	Display Frame 6
+343.0654 	EXP 	Display Frame 7
+343.1654 	EXP 	Display Frame 8
+343.2654 	EXP 	Display Frame 9
+343.3650 	DATA 	Keypress: equal
+343.3662 	EXP 	Display Frame 0
+343.4652 	EXP 	Display Frame 1
+343.5654 	EXP 	Display Frame 2
+343.6653 	EXP 	Display Frame 3
+343.7654 	EXP 	Display Frame 4
+343.8654 	EXP 	Display Frame 5
+343.9654 	EXP 	Display Frame 6
+344.0654 	EXP 	Display Frame 7
+344.1658 	EXP 	Display Frame 8
+344.2652 	EXP 	Display Frame 9
+344.3655 	DATA 	Keypress: equal
+344.3667 	EXP 	Display Frame 0
+344.4652 	EXP 	Display Frame 1
+344.5654 	EXP 	Display Frame 2
+344.6655 	EXP 	Display Frame 3
+344.7655 	EXP 	Display Frame 4
+344.8655 	EXP 	Display Frame 5
+344.9654 	EXP 	Display Frame 6
+345.0655 	EXP 	Display Frame 7
+345.1653 	EXP 	Display Frame 8
+345.2653 	EXP 	Display Frame 9
+345.3654 	EXP 	Display Frame 0
+345.3662 	DATA 	Keypress: equal
+345.4653 	EXP 	Display Frame 1
+345.5655 	EXP 	Display Frame 2
+345.6654 	EXP 	Display Frame 3
+345.7652 	EXP 	Display Frame 4
+345.8654 	EXP 	Display Frame 5
+345.9654 	EXP 	Display Frame 6
+346.0655 	EXP 	Display Frame 7
+346.1653 	EXP 	Display Frame 8
+346.2654 	EXP 	Display Frame 9
+346.3654 	EXP 	Display Frame 0
+346.3667 	DATA 	Keypress: equal
+346.4654 	EXP 	Display Frame 1
+346.5654 	EXP 	Display Frame 2
+346.6654 	EXP 	Display Frame 3
+346.7654 	EXP 	Display Frame 4
+346.8656 	EXP 	Display Frame 5
+346.9654 	EXP 	Display Frame 6
+347.0654 	EXP 	Display Frame 7
+347.1654 	EXP 	Display Frame 8
+347.2654 	EXP 	Display Frame 9
+347.3654 	EXP 	Display Frame 0
+347.3661 	DATA 	Keypress: equal
+347.4654 	EXP 	Display Frame 1
+347.5653 	EXP 	Display Frame 2
+347.6654 	EXP 	Display Frame 3
+347.7654 	EXP 	Display Frame 4
+347.8654 	EXP 	Display Frame 5
+347.9654 	EXP 	Display Frame 6
+348.0654 	EXP 	Display Frame 7
+348.1654 	EXP 	Display Frame 8
+348.2654 	EXP 	Display Frame 9
+348.3654 	EXP 	Display Frame 0
+348.3665 	DATA 	Keypress: equal
+348.4653 	EXP 	Display Frame 1
+348.5654 	EXP 	Display Frame 2
+348.6652 	EXP 	Display Frame 3
+348.7653 	EXP 	Display Frame 4
+348.8654 	EXP 	Display Frame 5
+348.9653 	EXP 	Display Frame 6
+349.0654 	EXP 	Display Frame 7
+349.1654 	EXP 	Display Frame 8
+349.2655 	EXP 	Display Frame 9
+349.3654 	EXP 	Display Frame 0
+349.3668 	DATA 	Keypress: equal
+349.4653 	EXP 	Display Frame 1
+349.5653 	EXP 	Display Frame 2
+349.6654 	EXP 	Display Frame 3
+349.7654 	EXP 	Display Frame 4
+349.8654 	EXP 	Display Frame 5
+349.9654 	EXP 	Display Frame 6
+350.0655 	EXP 	Display Frame 7
+350.1654 	EXP 	Display Frame 8
+350.2655 	EXP 	Display Frame 9
+350.3654 	EXP 	Display Frame 0
+350.3664 	DATA 	Keypress: equal
+350.4657 	EXP 	Display Frame 1
+350.5653 	EXP 	Display Frame 2
+350.6654 	EXP 	Display Frame 3
+350.7654 	EXP 	Display Frame 4
+350.8655 	EXP 	Display Frame 5
+350.9655 	EXP 	Display Frame 6
+351.0654 	EXP 	Display Frame 7
+351.1654 	EXP 	Display Frame 8
+351.2654 	EXP 	Display Frame 9
+351.3655 	EXP 	Display Frame 0
+351.3668 	DATA 	Keypress: equal
+351.4653 	EXP 	Display Frame 1
+351.5653 	EXP 	Display Frame 2
+351.6654 	EXP 	Display Frame 3
+351.7655 	EXP 	Display Frame 4
+351.8654 	EXP 	Display Frame 5
+351.9653 	EXP 	Display Frame 6
+352.0654 	EXP 	Display Frame 7
+352.1654 	EXP 	Display Frame 8
+352.2654 	EXP 	Display Frame 9
+352.3654 	EXP 	Display Frame 0
+352.3664 	DATA 	Keypress: equal
+352.4653 	EXP 	Display Frame 1
+352.5655 	EXP 	Display Frame 2
+352.6654 	EXP 	Display Frame 3
+352.7654 	EXP 	Display Frame 4
+352.8654 	EXP 	Display Frame 5
+352.9654 	EXP 	Display Frame 6
+353.0652 	EXP 	Display Frame 7
+353.1654 	EXP 	Display Frame 8
+353.2654 	EXP 	Display Frame 9
+353.3651 	DATA 	Keypress: equal
+353.3663 	EXP 	Display Frame 0
+353.3674 	EXP 	Display Fixation
+354.3646 	DATA 	Keypress: equal
+355.3644 	DATA 	Keypress: equal
+356.3642 	DATA 	Keypress: equal
+357.3647 	DATA 	Keypress: equal
+358.3646 	DATA 	Keypress: equal
+359.3646 	DATA 	Keypress: equal
+360.3644 	DATA 	Keypress: equal
+361.3644 	DATA 	Keypress: equal
+362.3646 	DATA 	Keypress: equal
+363.3645 	DATA 	Keypress: equal
+364.3647 	DATA 	Keypress: equal
+365.3644 	DATA 	Keypress: equal
+366.3643 	DATA 	Keypress: equal
+367.3645 	DATA 	Keypress: equal
+368.3638 	DATA 	Keypress: equal
+369.3647 	DATA 	Keypress: equal
+370.3647 	DATA 	Keypress: equal
+371.3645 	DATA 	Keypress: equal
+372.3638 	DATA 	Keypress: equal
+373.3638 	DATA 	Keypress: equal
+373.4651 	EXP 	Display Frame 1
+373.5650 	EXP 	Display Frame 2
+373.6651 	EXP 	Display Frame 3
+373.7651 	EXP 	Display Frame 4
+373.8652 	EXP 	Display Frame 5
+373.9652 	EXP 	Display Frame 6
+374.0652 	EXP 	Display Frame 7
+374.1652 	EXP 	Display Frame 8
+374.2652 	EXP 	Display Frame 9
+374.3654 	EXP 	Display Frame 0
+374.3668 	DATA 	Keypress: equal
+374.4650 	EXP 	Display Frame 1
+374.5652 	EXP 	Display Frame 2
+374.6652 	EXP 	Display Frame 3
+374.7652 	EXP 	Display Frame 4
+374.8652 	EXP 	Display Frame 5
+374.9652 	EXP 	Display Frame 6
+375.0652 	EXP 	Display Frame 7
+375.1652 	EXP 	Display Frame 8
+375.2652 	EXP 	Display Frame 9
+375.3650 	DATA 	Keypress: equal
+375.3663 	EXP 	Display Frame 0
+375.4650 	EXP 	Display Frame 1
+375.5652 	EXP 	Display Frame 2
+375.6652 	EXP 	Display Frame 3
+375.7653 	EXP 	Display Frame 4
+375.8656 	EXP 	Display Frame 5
+375.9650 	EXP 	Display Frame 6
+376.0652 	EXP 	Display Frame 7
+376.1652 	EXP 	Display Frame 8
+376.2652 	EXP 	Display Frame 9
+376.3656 	DATA 	Keypress: equal
+376.3668 	EXP 	Display Frame 0
+376.4652 	EXP 	Display Frame 1
+376.5652 	EXP 	Display Frame 2
+376.6651 	EXP 	Display Frame 3
+376.7651 	EXP 	Display Frame 4
+376.8652 	EXP 	Display Frame 5
+376.9652 	EXP 	Display Frame 6
+377.0652 	EXP 	Display Frame 7
+377.1652 	EXP 	Display Frame 8
+377.2652 	EXP 	Display Frame 9
+377.3649 	DATA 	Keypress: equal
+377.3663 	EXP 	Display Frame 0
+377.4652 	EXP 	Display Frame 1
+377.5652 	EXP 	Display Frame 2
+377.6653 	EXP 	Display Frame 3
+377.7652 	EXP 	Display Frame 4
+377.8653 	EXP 	Display Frame 5
+377.9652 	EXP 	Display Frame 6
+378.0653 	EXP 	Display Frame 7
+378.1651 	EXP 	Display Frame 8
+378.2652 	EXP 	Display Frame 9
+378.3651 	DATA 	Keypress: equal
+378.3662 	EXP 	Display Frame 0
+378.4651 	EXP 	Display Frame 1
+378.5652 	EXP 	Display Frame 2
+378.6652 	EXP 	Display Frame 3
+378.7652 	EXP 	Display Frame 4
+378.8654 	EXP 	Display Frame 5
+378.9651 	EXP 	Display Frame 6
+379.0651 	EXP 	Display Frame 7
+379.1652 	EXP 	Display Frame 8
+379.2651 	EXP 	Display Frame 9
+379.3654 	DATA 	Keypress: equal
+379.3666 	EXP 	Display Frame 0
+379.4652 	EXP 	Display Frame 1
+379.5652 	EXP 	Display Frame 2
+379.6652 	EXP 	Display Frame 3
+379.7652 	EXP 	Display Frame 4
+379.8651 	EXP 	Display Frame 5
+379.9653 	EXP 	Display Frame 6
+380.0652 	EXP 	Display Frame 7
+380.1651 	EXP 	Display Frame 8
+380.2652 	EXP 	Display Frame 9
+380.3650 	DATA 	Keypress: equal
+380.3661 	EXP 	Display Frame 0
+380.4652 	EXP 	Display Frame 1
+380.5651 	EXP 	Display Frame 2
+380.6651 	EXP 	Display Frame 3
+380.7652 	EXP 	Display Frame 4
+380.8652 	EXP 	Display Frame 5
+380.9652 	EXP 	Display Frame 6
+381.0652 	EXP 	Display Frame 7
+381.1652 	EXP 	Display Frame 8
+381.2652 	EXP 	Display Frame 9
+381.3657 	DATA 	Keypress: equal
+381.3672 	EXP 	Display Frame 0
+381.4650 	EXP 	Display Frame 1
+381.5650 	EXP 	Display Frame 2
+381.6654 	EXP 	Display Frame 3
+381.7650 	EXP 	Display Frame 4
+381.8651 	EXP 	Display Frame 5
+381.9651 	EXP 	Display Frame 6
+382.0653 	EXP 	Display Frame 7
+382.1652 	EXP 	Display Frame 8
+382.2652 	EXP 	Display Frame 9
+382.3653 	DATA 	Keypress: equal
+382.3668 	EXP 	Display Frame 0
+382.4651 	EXP 	Display Frame 1
+382.5652 	EXP 	Display Frame 2
+382.6652 	EXP 	Display Frame 3
+382.7651 	EXP 	Display Frame 4
+382.8652 	EXP 	Display Frame 5
+382.9652 	EXP 	Display Frame 6
+383.0652 	EXP 	Display Frame 7
+383.1652 	EXP 	Display Frame 8
+383.2652 	EXP 	Display Frame 9
+383.3649 	DATA 	Keypress: equal
+383.3661 	EXP 	Display Frame 0
+383.4652 	EXP 	Display Frame 1
+383.5652 	EXP 	Display Frame 2
+383.6651 	EXP 	Display Frame 3
+383.7651 	EXP 	Display Frame 4
+383.8654 	EXP 	Display Frame 5
+383.9651 	EXP 	Display Frame 6
+384.0651 	EXP 	Display Frame 7
+384.1653 	EXP 	Display Frame 8
+384.2652 	EXP 	Display Frame 9
+384.3654 	DATA 	Keypress: equal
+384.3667 	EXP 	Display Frame 0
+384.4651 	EXP 	Display Frame 1
+384.5651 	EXP 	Display Frame 2
+384.6652 	EXP 	Display Frame 3
+384.7652 	EXP 	Display Frame 4
+384.8652 	EXP 	Display Frame 5
+384.9652 	EXP 	Display Frame 6
+385.0653 	EXP 	Display Frame 7
+385.1652 	EXP 	Display Frame 8
+385.2652 	EXP 	Display Frame 9
+385.3655 	DATA 	Keypress: equal
+385.3669 	EXP 	Display Frame 0
+385.4651 	EXP 	Display Frame 1
+385.5651 	EXP 	Display Frame 2
+385.6652 	EXP 	Display Frame 3
+385.7652 	EXP 	Display Frame 4
+385.8652 	EXP 	Display Frame 5
+385.9652 	EXP 	Display Frame 6
+386.0653 	EXP 	Display Frame 7
+386.1652 	EXP 	Display Frame 8
+386.2652 	EXP 	Display Frame 9
+386.3652 	DATA 	Keypress: equal
+386.3667 	EXP 	Display Frame 0
+386.4650 	EXP 	Display Frame 1
+386.5651 	EXP 	Display Frame 2
+386.6650 	EXP 	Display Frame 3
+386.7651 	EXP 	Display Frame 4
+386.8651 	EXP 	Display Frame 5
+386.9652 	EXP 	Display Frame 6
+387.0652 	EXP 	Display Frame 7
+387.1652 	EXP 	Display Frame 8
+387.2652 	EXP 	Display Frame 9
+387.3655 	DATA 	Keypress: equal
+387.3670 	EXP 	Display Frame 0
+387.4651 	EXP 	Display Frame 1
+387.5650 	EXP 	Display Frame 2
+387.6651 	EXP 	Display Frame 3
+387.7651 	EXP 	Display Frame 4
+387.8652 	EXP 	Display Frame 5
+387.9656 	EXP 	Display Frame 6
+388.0651 	EXP 	Display Frame 7
+388.1652 	EXP 	Display Frame 8
+388.2652 	EXP 	Display Frame 9
+388.3652 	DATA 	Keypress: equal
+388.3663 	EXP 	Display Frame 0
+388.4652 	EXP 	Display Frame 1
+388.5651 	EXP 	Display Frame 2
+388.6651 	EXP 	Display Frame 3
+388.7650 	EXP 	Display Frame 4
+388.8651 	EXP 	Display Frame 5
+388.9651 	EXP 	Display Frame 6
+389.0653 	EXP 	Display Frame 7
+389.1651 	EXP 	Display Frame 8
+389.2652 	EXP 	Display Frame 9
+389.3656 	DATA 	Keypress: equal
+389.3672 	EXP 	Display Frame 0
+389.4650 	EXP 	Display Frame 1
+389.5651 	EXP 	Display Frame 2
+389.6651 	EXP 	Display Frame 3
+389.7652 	EXP 	Display Frame 4
+389.8652 	EXP 	Display Frame 5
+389.9652 	EXP 	Display Frame 6
+390.0651 	EXP 	Display Frame 7
+390.1653 	EXP 	Display Frame 8
+390.2651 	EXP 	Display Frame 9
+390.3649 	DATA 	Keypress: equal
+390.3659 	EXP 	Display Frame 0
+390.4652 	EXP 	Display Frame 1
+390.5652 	EXP 	Display Frame 2
+390.6652 	EXP 	Display Frame 3
+390.7652 	EXP 	Display Frame 4
+390.8650 	EXP 	Display Frame 5
+390.9652 	EXP 	Display Frame 6
+391.0652 	EXP 	Display Frame 7
+391.1652 	EXP 	Display Frame 8
+391.2652 	EXP 	Display Frame 9
+391.3656 	DATA 	Keypress: equal
+391.3672 	EXP 	Display Frame 0
+391.4650 	EXP 	Display Frame 1
+391.5650 	EXP 	Display Frame 2
+391.6651 	EXP 	Display Frame 3
+391.7651 	EXP 	Display Frame 4
+391.8652 	EXP 	Display Frame 5
+391.9649 	EXP 	Display Frame 6
+392.0653 	EXP 	Display Frame 7
+392.1652 	EXP 	Display Frame 8
+392.2652 	EXP 	Display Frame 9
+392.3650 	DATA 	Keypress: equal
+392.3660 	EXP 	Display Frame 0
+392.4651 	EXP 	Display Frame 1
+392.5652 	EXP 	Display Frame 2
+392.6650 	EXP 	Display Frame 3
+392.7652 	EXP 	Display Frame 4
+392.8652 	EXP 	Display Frame 5
+392.9653 	EXP 	Display Frame 6
+393.0653 	EXP 	Display Frame 7
+393.1655 	EXP 	Display Frame 8
+393.2652 	EXP 	Display Frame 9
+393.3650 	DATA 	Keypress: equal
+393.3660 	EXP 	Display Frame 0
+393.3670 	EXP 	Display Fixation
+394.3639 	DATA 	Keypress: equal
+395.3637 	DATA 	Keypress: equal
+396.3635 	DATA 	Keypress: equal
+397.3636 	DATA 	Keypress: equal
+398.3636 	DATA 	Keypress: equal
+399.3639 	DATA 	Keypress: equal
+400.3640 	DATA 	Keypress: equal
+401.3637 	DATA 	Keypress: equal
+402.3636 	DATA 	Keypress: equal
+403.3636 	DATA 	Keypress: equal
+404.3639 	DATA 	Keypress: equal
+405.3639 	DATA 	Keypress: equal
+406.3637 	DATA 	Keypress: equal
+407.3640 	DATA 	Keypress: equal
+408.3638 	DATA 	Keypress: equal
+409.3640 	DATA 	Keypress: equal
+410.3639 	DATA 	Keypress: equal
+411.3640 	DATA 	Keypress: equal
+412.3638 	DATA 	Keypress: equal
+413.3640 	DATA 	Keypress: equal
+413.4654 	EXP 	Display Frame 1
+413.5653 	EXP 	Display Frame 2
+413.6655 	EXP 	Display Frame 3
+413.7655 	EXP 	Display Frame 4
+413.8655 	EXP 	Display Frame 5
+413.9654 	EXP 	Display Frame 6
+414.0655 	EXP 	Display Frame 7
+414.1655 	EXP 	Display Frame 8
+414.2655 	EXP 	Display Frame 9
+414.3656 	DATA 	Keypress: equal
+414.3669 	EXP 	Display Frame 0
+414.4654 	EXP 	Display Frame 1
+414.5654 	EXP 	Display Frame 2
+414.6655 	EXP 	Display Frame 3
+414.7654 	EXP 	Display Frame 4
+414.8655 	EXP 	Display Frame 5
+414.9654 	EXP 	Display Frame 6
+415.0655 	EXP 	Display Frame 7
+415.1655 	EXP 	Display Frame 8
+415.2654 	EXP 	Display Frame 9
+415.3654 	DATA 	Keypress: equal
+415.3667 	EXP 	Display Frame 0
+415.4654 	EXP 	Display Frame 1
+415.5653 	EXP 	Display Frame 2
+415.6655 	EXP 	Display Frame 3
+415.7654 	EXP 	Display Frame 4
+415.8653 	EXP 	Display Frame 5
+415.9655 	EXP 	Display Frame 6
+416.0656 	EXP 	Display Frame 7
+416.1654 	EXP 	Display Frame 8
+416.2654 	EXP 	Display Frame 9
+416.3656 	DATA 	Keypress: equal
+416.3671 	EXP 	Display Frame 0
+416.4667 	EXP 	Display Frame 1
+416.5655 	EXP 	Display Frame 2
+416.6655 	EXP 	Display Frame 3
+416.7655 	EXP 	Display Frame 4
+416.8654 	EXP 	Display Frame 5
+416.9654 	EXP 	Display Frame 6
+417.0654 	EXP 	Display Frame 7
+417.1655 	EXP 	Display Frame 8
+417.2655 	EXP 	Display Frame 9
+417.3652 	DATA 	Keypress: equal
+417.3663 	EXP 	Display Frame 0
+417.4655 	EXP 	Display Frame 1
+417.5654 	EXP 	Display Frame 2
+417.6654 	EXP 	Display Frame 3
+417.7655 	EXP 	Display Frame 4
+417.8655 	EXP 	Display Frame 5
+417.9655 	EXP 	Display Frame 6
+418.0655 	EXP 	Display Frame 7
+418.1654 	EXP 	Display Frame 8
+418.2655 	EXP 	Display Frame 9
+418.3659 	DATA 	Keypress: equal
+418.3676 	EXP 	Display Frame 0
+418.4653 	EXP 	Display Frame 1
+418.5654 	EXP 	Display Frame 2
+418.6655 	EXP 	Display Frame 3
+418.7655 	EXP 	Display Frame 4
+418.8655 	EXP 	Display Frame 5
+418.9653 	EXP 	Display Frame 6
+419.0657 	EXP 	Display Frame 7
+419.1657 	EXP 	Display Frame 8
+419.2653 	EXP 	Display Frame 9
+419.3656 	DATA 	Keypress: equal
+419.3670 	EXP 	Display Frame 0
+419.4653 	EXP 	Display Frame 1
+419.5653 	EXP 	Display Frame 2
+419.6656 	EXP 	Display Frame 3
+419.7655 	EXP 	Display Frame 4
+419.8655 	EXP 	Display Frame 5
+419.9655 	EXP 	Display Frame 6
+420.0655 	EXP 	Display Frame 7
+420.1655 	EXP 	Display Frame 8
+420.2653 	EXP 	Display Frame 9
+420.3657 	DATA 	Keypress: equal
+420.3672 	EXP 	Display Frame 0
+420.4653 	EXP 	Display Frame 1
+420.5656 	EXP 	Display Frame 2
+420.6654 	EXP 	Display Frame 3
+420.7653 	EXP 	Display Frame 4
+420.8655 	EXP 	Display Frame 5
+420.9654 	EXP 	Display Frame 6
+421.0655 	EXP 	Display Frame 7
+421.1656 	EXP 	Display Frame 8
+421.2655 	EXP 	Display Frame 9
+421.3656 	DATA 	Keypress: equal
+421.3669 	EXP 	Display Frame 0
+421.4654 	EXP 	Display Frame 1
+421.5655 	EXP 	Display Frame 2
+421.6654 	EXP 	Display Frame 3
+421.7654 	EXP 	Display Frame 4
+421.8655 	EXP 	Display Frame 5
+421.9655 	EXP 	Display Frame 6
+422.0655 	EXP 	Display Frame 7
+422.1655 	EXP 	Display Frame 8
+422.2655 	EXP 	Display Frame 9
+422.3659 	DATA 	Keypress: equal
+422.3674 	EXP 	Display Frame 0
+422.4653 	EXP 	Display Frame 1
+422.5655 	EXP 	Display Frame 2
+422.6655 	EXP 	Display Frame 3
+422.7656 	EXP 	Display Frame 4
+422.8655 	EXP 	Display Frame 5
+422.9655 	EXP 	Display Frame 6
+423.0655 	EXP 	Display Frame 7
+423.1655 	EXP 	Display Frame 8
+423.2655 	EXP 	Display Frame 9
+423.3654 	DATA 	Keypress: equal
+423.3665 	EXP 	Display Frame 0
+423.4655 	EXP 	Display Frame 1
+423.5654 	EXP 	Display Frame 2
+423.6653 	EXP 	Display Frame 3
+423.7656 	EXP 	Display Frame 4
+423.8654 	EXP 	Display Frame 5
+423.9655 	EXP 	Display Frame 6
+424.0654 	EXP 	Display Frame 7
+424.1655 	EXP 	Display Frame 8
+424.2654 	EXP 	Display Frame 9
+424.3658 	DATA 	Keypress: equal
+424.3674 	EXP 	Display Frame 0
+424.4653 	EXP 	Display Frame 1
+424.5654 	EXP 	Display Frame 2
+424.6656 	EXP 	Display Frame 3
+424.7655 	EXP 	Display Frame 4
+424.8655 	EXP 	Display Frame 5
+424.9654 	EXP 	Display Frame 6
+425.0657 	EXP 	Display Frame 7
+425.1655 	EXP 	Display Frame 8
+425.2655 	EXP 	Display Frame 9
+425.3657 	DATA 	Keypress: equal
+425.3671 	EXP 	Display Frame 0
+425.4655 	EXP 	Display Frame 1
+425.5654 	EXP 	Display Frame 2
+425.6655 	EXP 	Display Frame 3
+425.7655 	EXP 	Display Frame 4
+425.8656 	EXP 	Display Frame 5
+425.9655 	EXP 	Display Frame 6
+426.0656 	EXP 	Display Frame 7
+426.1654 	EXP 	Display Frame 8
+426.2654 	EXP 	Display Frame 9
+426.3656 	DATA 	Keypress: equal
+426.3670 	EXP 	Display Frame 0
+426.4654 	EXP 	Display Frame 1
+426.5654 	EXP 	Display Frame 2
+426.6654 	EXP 	Display Frame 3
+426.7654 	EXP 	Display Frame 4
+426.8655 	EXP 	Display Frame 5
+426.9654 	EXP 	Display Frame 6
+427.0655 	EXP 	Display Frame 7
+427.1654 	EXP 	Display Frame 8
+427.2655 	EXP 	Display Frame 9
+427.3657 	DATA 	Keypress: equal
+427.3672 	EXP 	Display Frame 0
+427.4654 	EXP 	Display Frame 1
+427.5655 	EXP 	Display Frame 2
+427.6655 	EXP 	Display Frame 3
+427.7652 	EXP 	Display Frame 4
+427.8653 	EXP 	Display Frame 5
+427.9655 	EXP 	Display Frame 6
+428.0654 	EXP 	Display Frame 7
+428.1654 	EXP 	Display Frame 8
+428.2655 	EXP 	Display Frame 9
+428.3656 	DATA 	Keypress: equal
+428.3670 	EXP 	Display Frame 0
+428.4657 	EXP 	Display Frame 1
+428.5654 	EXP 	Display Frame 2
+428.6655 	EXP 	Display Frame 3
+428.7654 	EXP 	Display Frame 4
+428.8655 	EXP 	Display Frame 5
+428.9656 	EXP 	Display Frame 6
+429.0654 	EXP 	Display Frame 7
+429.1654 	EXP 	Display Frame 8
+429.2654 	EXP 	Display Frame 9
+429.3657 	DATA 	Keypress: equal
+429.3671 	EXP 	Display Frame 0
+429.4654 	EXP 	Display Frame 1
+429.5654 	EXP 	Display Frame 2
+429.6654 	EXP 	Display Frame 3
+429.7655 	EXP 	Display Frame 4
+429.8655 	EXP 	Display Frame 5
+429.9655 	EXP 	Display Frame 6
+430.0656 	EXP 	Display Frame 7
+430.1655 	EXP 	Display Frame 8
+430.2654 	EXP 	Display Frame 9
+430.3650 	DATA 	Keypress: equal
+430.3661 	EXP 	Display Frame 0
+430.4655 	EXP 	Display Frame 1
+430.5654 	EXP 	Display Frame 2
+430.6654 	EXP 	Display Frame 3
+430.7655 	EXP 	Display Frame 4
+430.8656 	EXP 	Display Frame 5
+430.9655 	EXP 	Display Frame 6
+431.0655 	EXP 	Display Frame 7
+431.1655 	EXP 	Display Frame 8
+431.2654 	EXP 	Display Frame 9
+431.3654 	DATA 	Keypress: equal
+431.3664 	EXP 	Display Frame 0
+431.4654 	EXP 	Display Frame 1
+431.5653 	EXP 	Display Frame 2
+431.6654 	EXP 	Display Frame 3
+431.7654 	EXP 	Display Frame 4
+431.8660 	EXP 	Display Frame 5
+431.9653 	EXP 	Display Frame 6
+432.0655 	EXP 	Display Frame 7
+432.1655 	EXP 	Display Frame 8
+432.2655 	EXP 	Display Frame 9
+432.3659 	DATA 	Keypress: equal
+432.3671 	EXP 	Display Frame 0
+432.4654 	EXP 	Display Frame 1
+432.5655 	EXP 	Display Frame 2
+432.6655 	EXP 	Display Frame 3
+432.7655 	EXP 	Display Frame 4
+432.8655 	EXP 	Display Frame 5
+432.9655 	EXP 	Display Frame 6
+433.0654 	EXP 	Display Frame 7
+433.1654 	EXP 	Display Frame 8
+433.2654 	EXP 	Display Frame 9
+433.3653 	DATA 	Keypress: equal
+433.3664 	EXP 	Display Frame 0
+433.3675 	EXP 	Display Fixation
+434.3641 	DATA 	Keypress: equal
+435.3639 	DATA 	Keypress: equal
+436.3638 	DATA 	Keypress: equal
+437.3641 	DATA 	Keypress: equal
+438.3635 	DATA 	Keypress: equal
+439.3643 	DATA 	Keypress: equal
+440.3640 	DATA 	Keypress: equal
+441.3639 	DATA 	Keypress: equal
+442.3642 	DATA 	Keypress: equal
+443.3639 	DATA 	Keypress: equal
+444.3641 	DATA 	Keypress: equal
+445.3641 	DATA 	Keypress: equal
+446.3640 	DATA 	Keypress: equal
+447.3643 	DATA 	Keypress: equal
+448.3643 	DATA 	Keypress: equal
+449.3643 	DATA 	Keypress: equal
+450.3640 	DATA 	Keypress: equal
+451.3643 	DATA 	Keypress: equal
+452.3642 	DATA 	Keypress: equal
+453.3643 	DATA 	Keypress: equal
+453.4656 	EXP 	Display Frame 1
+453.5656 	EXP 	Display Frame 2
+453.6657 	EXP 	Display Frame 3
+453.7656 	EXP 	Display Frame 4
+453.8657 	EXP 	Display Frame 5
+453.9656 	EXP 	Display Frame 6
+454.0658 	EXP 	Display Frame 7
+454.1656 	EXP 	Display Frame 8
+454.2657 	EXP 	Display Frame 9
+454.3659 	DATA 	Keypress: equal
+454.3671 	EXP 	Display Frame 0
+454.4656 	EXP 	Display Frame 1
+454.5657 	EXP 	Display Frame 2
+454.6657 	EXP 	Display Frame 3
+454.7657 	EXP 	Display Frame 4
+454.8657 	EXP 	Display Frame 5
+454.9656 	EXP 	Display Frame 6
+455.0657 	EXP 	Display Frame 7
+455.1657 	EXP 	Display Frame 8
+455.2657 	EXP 	Display Frame 9
+455.3656 	DATA 	Keypress: equal
+455.3669 	EXP 	Display Frame 0
+455.4656 	EXP 	Display Frame 1
+455.5657 	EXP 	Display Frame 2
+455.6656 	EXP 	Display Frame 3
+455.7656 	EXP 	Display Frame 4
+455.8657 	EXP 	Display Frame 5
+455.9659 	EXP 	Display Frame 6
+456.0657 	EXP 	Display Frame 7
+456.1657 	EXP 	Display Frame 8
+456.2657 	EXP 	Display Frame 9
+456.3655 	DATA 	Keypress: equal
+456.3668 	EXP 	Display Frame 0
+456.4655 	EXP 	Display Frame 1
+456.5657 	EXP 	Display Frame 2
+456.6657 	EXP 	Display Frame 3
+456.7657 	EXP 	Display Frame 4
+456.8657 	EXP 	Display Frame 5
+456.9657 	EXP 	Display Frame 6
+457.0657 	EXP 	Display Frame 7
+457.1657 	EXP 	Display Frame 8
+457.2662 	EXP 	Display Frame 9
+457.3657 	DATA 	Keypress: equal
+457.3671 	EXP 	Display Frame 0
+457.4655 	EXP 	Display Frame 1
+457.5655 	EXP 	Display Frame 2
+457.6657 	EXP 	Display Frame 3
+457.7657 	EXP 	Display Frame 4
+457.8657 	EXP 	Display Frame 5
+457.9659 	EXP 	Display Frame 6
+458.0658 	EXP 	Display Frame 7
+458.1656 	EXP 	Display Frame 8
+458.2657 	EXP 	Display Frame 9
+458.3658 	DATA 	Keypress: equal
+458.3673 	EXP 	Display Frame 0
+458.4655 	EXP 	Display Frame 1
+458.5656 	EXP 	Display Frame 2
+458.6657 	EXP 	Display Frame 3
+458.7657 	EXP 	Display Frame 4
+458.8657 	EXP 	Display Frame 5
+458.9656 	EXP 	Display Frame 6
+459.0657 	EXP 	Display Frame 7
+459.1655 	EXP 	Display Frame 8
+459.2659 	EXP 	Display Frame 9
+459.3657 	DATA 	Keypress: equal
+459.3670 	EXP 	Display Frame 0
+459.4655 	EXP 	Display Frame 1
+459.5657 	EXP 	Display Frame 2
+459.6657 	EXP 	Display Frame 3
+459.7657 	EXP 	Display Frame 4
+459.8657 	EXP 	Display Frame 5
+459.9657 	EXP 	Display Frame 6
+460.0657 	EXP 	Display Frame 7
+460.1658 	EXP 	Display Frame 8
+460.2657 	EXP 	Display Frame 9
+460.3656 	DATA 	Keypress: equal
+460.3672 	EXP 	Display Frame 0
+460.4655 	EXP 	Display Frame 1
+460.5656 	EXP 	Display Frame 2
+460.6657 	EXP 	Display Frame 3
+460.7657 	EXP 	Display Frame 4
+460.8657 	EXP 	Display Frame 5
+460.9657 	EXP 	Display Frame 6
+461.0657 	EXP 	Display Frame 7
+461.1657 	EXP 	Display Frame 8
+461.2658 	EXP 	Display Frame 9
+461.3656 	DATA 	Keypress: equal
+461.3670 	EXP 	Display Frame 0
+461.4655 	EXP 	Display Frame 1
+461.5656 	EXP 	Display Frame 2
+461.6657 	EXP 	Display Frame 3
+461.7657 	EXP 	Display Frame 4
+461.8656 	EXP 	Display Frame 5
+461.9657 	EXP 	Display Frame 6
+462.0657 	EXP 	Display Frame 7
+462.1657 	EXP 	Display Frame 8
+462.2658 	EXP 	Display Frame 9
+462.3655 	DATA 	Keypress: equal
+462.3668 	EXP 	Display Frame 0
+462.4656 	EXP 	Display Frame 1
+462.5657 	EXP 	Display Frame 2
+462.6657 	EXP 	Display Frame 3
+462.7657 	EXP 	Display Frame 4
+462.8657 	EXP 	Display Frame 5
+462.9655 	EXP 	Display Frame 6
+463.0658 	EXP 	Display Frame 7
+463.1657 	EXP 	Display Frame 8
+463.2657 	EXP 	Display Frame 9
+463.3655 	DATA 	Keypress: equal
+463.3665 	EXP 	Display Frame 0
+463.4656 	EXP 	Display Frame 1
+463.5657 	EXP 	Display Frame 2
+463.6657 	EXP 	Display Frame 3
+463.7657 	EXP 	Display Frame 4
+463.8657 	EXP 	Display Frame 5
+463.9656 	EXP 	Display Frame 6
+464.0657 	EXP 	Display Frame 7
+464.1657 	EXP 	Display Frame 8
+464.2657 	EXP 	Display Frame 9
+464.3657 	DATA 	Keypress: equal
+464.3667 	EXP 	Display Frame 0
+464.4657 	EXP 	Display Frame 1
+464.5657 	EXP 	Display Frame 2
+464.6657 	EXP 	Display Frame 3
+464.7657 	EXP 	Display Frame 4
+464.8657 	EXP 	Display Frame 5
+464.9657 	EXP 	Display Frame 6
+465.0657 	EXP 	Display Frame 7
+465.1658 	EXP 	Display Frame 8
+465.2657 	EXP 	Display Frame 9
+465.3660 	DATA 	Keypress: equal
+465.3673 	EXP 	Display Frame 0
+465.4656 	EXP 	Display Frame 1
+465.5657 	EXP 	Display Frame 2
+465.6657 	EXP 	Display Frame 3
+465.7657 	EXP 	Display Frame 4
+465.8657 	EXP 	Display Frame 5
+465.9657 	EXP 	Display Frame 6
+466.0658 	EXP 	Display Frame 7
+466.1658 	EXP 	Display Frame 8
+466.2657 	EXP 	Display Frame 9
+466.3654 	DATA 	Keypress: equal
+466.3666 	EXP 	Display Frame 0
+466.4656 	EXP 	Display Frame 1
+466.5656 	EXP 	Display Frame 2
+466.6657 	EXP 	Display Frame 3
+466.7657 	EXP 	Display Frame 4
+466.8657 	EXP 	Display Frame 5
+466.9657 	EXP 	Display Frame 6
+467.0658 	EXP 	Display Frame 7
+467.1657 	EXP 	Display Frame 8
+467.2657 	EXP 	Display Frame 9
+467.3658 	DATA 	Keypress: equal
+467.3671 	EXP 	Display Frame 0
+467.4655 	EXP 	Display Frame 1
+467.5657 	EXP 	Display Frame 2
+467.6657 	EXP 	Display Frame 3
+467.7657 	EXP 	Display Frame 4
+467.8657 	EXP 	Display Frame 5
+467.9657 	EXP 	Display Frame 6
+468.0657 	EXP 	Display Frame 7
+468.1658 	EXP 	Display Frame 8
+468.2657 	EXP 	Display Frame 9
+468.3657 	EXP 	Display Frame 0
+468.3663 	DATA 	Keypress: equal
+468.4657 	EXP 	Display Frame 1
+468.5656 	EXP 	Display Frame 2
+468.6657 	EXP 	Display Frame 3
+468.7655 	EXP 	Display Frame 4
+468.8656 	EXP 	Display Frame 5
+468.9656 	EXP 	Display Frame 6
+469.0657 	EXP 	Display Frame 7
+469.1656 	EXP 	Display Frame 8
+469.2655 	EXP 	Display Frame 9
+469.3662 	DATA 	Keypress: equal
+469.3677 	EXP 	Display Frame 0
+469.4655 	EXP 	Display Frame 1
+469.5656 	EXP 	Display Frame 2
+469.6657 	EXP 	Display Frame 3
+469.7657 	EXP 	Display Frame 4
+469.8662 	EXP 	Display Frame 5
+469.9656 	EXP 	Display Frame 6
+470.0658 	EXP 	Display Frame 7
+470.1657 	EXP 	Display Frame 8
+470.2657 	EXP 	Display Frame 9
+470.3660 	DATA 	Keypress: equal
+470.3676 	EXP 	Display Frame 0
+470.4657 	EXP 	Display Frame 1
+470.5657 	EXP 	Display Frame 2
+470.6657 	EXP 	Display Frame 3
+470.7657 	EXP 	Display Frame 4
+470.8657 	EXP 	Display Frame 5
+470.9657 	EXP 	Display Frame 6
+471.0657 	EXP 	Display Frame 7
+471.1657 	EXP 	Display Frame 8
+471.2658 	EXP 	Display Frame 9
+471.3654 	DATA 	Keypress: equal
+471.3667 	EXP 	Display Frame 0
+471.4654 	EXP 	Display Frame 1
+471.5657 	EXP 	Display Frame 2
+471.6656 	EXP 	Display Frame 3
+471.7655 	EXP 	Display Frame 4
+471.8657 	EXP 	Display Frame 5
+471.9657 	EXP 	Display Frame 6
+472.0657 	EXP 	Display Frame 7
+472.1657 	EXP 	Display Frame 8
+472.2657 	EXP 	Display Frame 9
+472.3660 	DATA 	Keypress: equal
+472.3674 	EXP 	Display Frame 0
+472.4656 	EXP 	Display Frame 1
+472.5657 	EXP 	Display Frame 2
+472.6656 	EXP 	Display Frame 3
+472.7656 	EXP 	Display Frame 4
+472.8657 	EXP 	Display Frame 5
+472.9657 	EXP 	Display Frame 6
+473.0658 	EXP 	Display Frame 7
+473.1657 	EXP 	Display Frame 8
+473.2656 	EXP 	Display Frame 9
+473.3653 	DATA 	Keypress: equal
+473.3663 	EXP 	Display Frame 0
+473.3672 	EXP 	Display Fixation
+474.3645 	DATA 	Keypress: equal
+475.3641 	DATA 	Keypress: equal
+476.3643 	DATA 	Keypress: equal
+477.3641 	DATA 	Keypress: equal
+478.3645 	DATA 	Keypress: equal
+479.3644 	DATA 	Keypress: equal
+480.3647 	DATA 	Keypress: equal
+481.3642 	DATA 	Keypress: equal
+482.3644 	DATA 	Keypress: equal
+483.3641 	DATA 	Keypress: equal
+484.3646 	DATA 	Keypress: equal
+485.3646 	DATA 	Keypress: equal
+486.3643 	DATA 	Keypress: equal
+487.3643 	DATA 	Keypress: equal
+488.3645 	DATA 	Keypress: equal
+489.3646 	DATA 	Keypress: equal
+490.3645 	DATA 	Keypress: equal
+491.3635 	DATA 	Keypress: equal
+492.3641 	DATA 	Keypress: equal
+493.3633 	DATA 	Keypress: equal
+493.4644 	EXP 	Display Frame 1
+493.5644 	EXP 	Display Frame 2
+493.6646 	EXP 	Display Frame 3
+493.7645 	EXP 	Display Frame 4
+493.8645 	EXP 	Display Frame 5
+493.9646 	EXP 	Display Frame 6
+494.0646 	EXP 	Display Frame 7
+494.1646 	EXP 	Display Frame 8
+494.2645 	EXP 	Display Frame 9
+494.3643 	DATA 	Keypress: equal
+494.3654 	EXP 	Display Frame 0
+494.4644 	EXP 	Display Frame 1
+494.5645 	EXP 	Display Frame 2
+494.6645 	EXP 	Display Frame 3
+494.7650 	EXP 	Display Frame 4
+494.8644 	EXP 	Display Frame 5
+494.9645 	EXP 	Display Frame 6
+495.0645 	EXP 	Display Frame 7
+495.1646 	EXP 	Display Frame 8
+495.2645 	EXP 	Display Frame 9
+495.3647 	DATA 	Keypress: equal
+495.3659 	EXP 	Display Frame 0
+495.4644 	EXP 	Display Frame 1
+495.5644 	EXP 	Display Frame 2
+495.6645 	EXP 	Display Frame 3
+495.7645 	EXP 	Display Frame 4
+495.8645 	EXP 	Display Frame 5
+495.9645 	EXP 	Display Frame 6
+496.0645 	EXP 	Display Frame 7
+496.1645 	EXP 	Display Frame 8
+496.2645 	EXP 	Display Frame 9
+496.3645 	EXP 	Display Frame 0
+496.4645 	DATA 	Keypress: equal
+496.4665 	EXP 	Display Frame 1
+496.5643 	EXP 	Display Frame 2
+496.6643 	EXP 	Display Frame 3
+496.7645 	EXP 	Display Frame 4
+496.8645 	EXP 	Display Frame 5
+496.9645 	EXP 	Display Frame 6
+497.0645 	EXP 	Display Frame 7
+497.1646 	EXP 	Display Frame 8
+497.2646 	EXP 	Display Frame 9
+497.3645 	EXP 	Display Frame 0
+497.4645 	DATA 	Keypress: equal
+497.4656 	EXP 	Display Frame 1
+497.5644 	EXP 	Display Frame 2
+497.6645 	EXP 	Display Frame 3
+497.7645 	EXP 	Display Frame 4
+497.8645 	EXP 	Display Frame 5
+497.9645 	EXP 	Display Frame 6
+498.0645 	EXP 	Display Frame 7
+498.1644 	EXP 	Display Frame 8
+498.2645 	EXP 	Display Frame 9
+498.3645 	EXP 	Display Frame 0
+498.3652 	DATA 	Keypress: equal
+498.4645 	EXP 	Display Frame 1
+498.5645 	EXP 	Display Frame 2
+498.6645 	EXP 	Display Frame 3
+498.7645 	EXP 	Display Frame 4
+498.8645 	EXP 	Display Frame 5
+498.9645 	EXP 	Display Frame 6
+499.0645 	EXP 	Display Frame 7
+499.1646 	EXP 	Display Frame 8
+499.2645 	EXP 	Display Frame 9
+499.3644 	DATA 	Keypress: equal
+499.3656 	EXP 	Display Frame 0
+499.4645 	EXP 	Display Frame 1
+499.5645 	EXP 	Display Frame 2
+499.6645 	EXP 	Display Frame 3
+499.7645 	EXP 	Display Frame 4
+499.8645 	EXP 	Display Frame 5
+499.9645 	EXP 	Display Frame 6
+500.0645 	EXP 	Display Frame 7
+500.1645 	EXP 	Display Frame 8
+500.2645 	EXP 	Display Frame 9
+500.3645 	EXP 	Display Frame 0
+500.3655 	DATA 	Keypress: equal
+500.4644 	EXP 	Display Frame 1
+500.5646 	EXP 	Display Frame 2
+500.6645 	EXP 	Display Frame 3
+500.7643 	EXP 	Display Frame 4
+500.8644 	EXP 	Display Frame 5
+500.9645 	EXP 	Display Frame 6
+501.0649 	EXP 	Display Frame 7
+501.1644 	EXP 	Display Frame 8
+501.2645 	EXP 	Display Frame 9
+501.3647 	DATA 	Keypress: equal
+501.3661 	EXP 	Display Frame 0
+501.4644 	EXP 	Display Frame 1
+501.5645 	EXP 	Display Frame 2
+501.6645 	EXP 	Display Frame 3
+501.7645 	EXP 	Display Frame 4
+501.8646 	EXP 	Display Frame 5
+501.9645 	EXP 	Display Frame 6
+502.0645 	EXP 	Display Frame 7
+502.1646 	EXP 	Display Frame 8
+502.2645 	EXP 	Display Frame 9
+502.3645 	EXP 	Display Frame 0
+502.3656 	DATA 	Keypress: equal
+502.4645 	EXP 	Display Frame 1
+502.5645 	EXP 	Display Frame 2
+502.6646 	EXP 	Display Frame 3
+502.7643 	EXP 	Display Frame 4
+502.8645 	EXP 	Display Frame 5
+502.9645 	EXP 	Display Frame 6
+503.0645 	EXP 	Display Frame 7
+503.1645 	EXP 	Display Frame 8
+503.2645 	EXP 	Display Frame 9
+503.3641 	DATA 	Keypress: equal
+503.3653 	EXP 	Display Frame 0
+503.4644 	EXP 	Display Frame 1
+503.5645 	EXP 	Display Frame 2
+503.6645 	EXP 	Display Frame 3
+503.7645 	EXP 	Display Frame 4
+503.8645 	EXP 	Display Frame 5
+503.9647 	EXP 	Display Frame 6
+504.0645 	EXP 	Display Frame 7
+504.1645 	EXP 	Display Frame 8
+504.2645 	EXP 	Display Frame 9
+504.3646 	EXP 	Display Frame 0
+504.3658 	DATA 	Keypress: equal
+504.4646 	EXP 	Display Frame 1
+504.5644 	EXP 	Display Frame 2
+504.6644 	EXP 	Display Frame 3
+504.7645 	EXP 	Display Frame 4
+504.8645 	EXP 	Display Frame 5
+504.9645 	EXP 	Display Frame 6
+505.0646 	EXP 	Display Frame 7
+505.1645 	EXP 	Display Frame 8
+505.2645 	EXP 	Display Frame 9
+505.3646 	EXP 	Display Frame 0
+505.3659 	DATA 	Keypress: equal
+505.4645 	EXP 	Display Frame 1
+505.5645 	EXP 	Display Frame 2
+505.6644 	EXP 	Display Frame 3
+505.7646 	EXP 	Display Frame 4
+505.8645 	EXP 	Display Frame 5
+505.9645 	EXP 	Display Frame 6
+506.0645 	EXP 	Display Frame 7
+506.1644 	EXP 	Display Frame 8
+506.2645 	EXP 	Display Frame 9
+506.3647 	DATA 	Keypress: equal
+506.3661 	EXP 	Display Frame 0
+506.4645 	EXP 	Display Frame 1
+506.5645 	EXP 	Display Frame 2
+506.6645 	EXP 	Display Frame 3
+506.7645 	EXP 	Display Frame 4
+506.8646 	EXP 	Display Frame 5
+506.9645 	EXP 	Display Frame 6
+507.0645 	EXP 	Display Frame 7
+507.1646 	EXP 	Display Frame 8
+507.2646 	EXP 	Display Frame 9
+507.3648 	EXP 	Display Frame 0
+507.3659 	DATA 	Keypress: equal
+507.4643 	EXP 	Display Frame 1
+507.5644 	EXP 	Display Frame 2
+507.6645 	EXP 	Display Frame 3
+507.7645 	EXP 	Display Frame 4
+507.8645 	EXP 	Display Frame 5
+507.9646 	EXP 	Display Frame 6
+508.0646 	EXP 	Display Frame 7
+508.1645 	EXP 	Display Frame 8
+508.2645 	EXP 	Display Frame 9
+508.3645 	EXP 	Display Frame 0
+508.3654 	DATA 	Keypress: equal
+508.4644 	EXP 	Display Frame 1
+508.5645 	EXP 	Display Frame 2
+508.6645 	EXP 	Display Frame 3
+508.7645 	EXP 	Display Frame 4
+508.8645 	EXP 	Display Frame 5
+508.9645 	EXP 	Display Frame 6
+509.0645 	EXP 	Display Frame 7
+509.1646 	EXP 	Display Frame 8
+509.2645 	EXP 	Display Frame 9
+509.3645 	EXP 	Display Frame 0
+509.3654 	DATA 	Keypress: equal
+509.4644 	EXP 	Display Frame 1
+509.5644 	EXP 	Display Frame 2
+509.6642 	EXP 	Display Frame 3
+509.7646 	EXP 	Display Frame 4
+509.8645 	EXP 	Display Frame 5
+509.9645 	EXP 	Display Frame 6
+510.0646 	EXP 	Display Frame 7
+510.1645 	EXP 	Display Frame 8
+510.2645 	EXP 	Display Frame 9
+510.3645 	EXP 	Display Frame 0
+510.3656 	DATA 	Keypress: equal
+510.4645 	EXP 	Display Frame 1
+510.5646 	EXP 	Display Frame 2
+510.6645 	EXP 	Display Frame 3
+510.7645 	EXP 	Display Frame 4
+510.8645 	EXP 	Display Frame 5
+510.9644 	EXP 	Display Frame 6
+511.0645 	EXP 	Display Frame 7
+511.1645 	EXP 	Display Frame 8
+511.2645 	EXP 	Display Frame 9
+511.3645 	EXP 	Display Frame 0
+511.3657 	DATA 	Keypress: equal
+511.4645 	EXP 	Display Frame 1
+511.5644 	EXP 	Display Frame 2
+511.6645 	EXP 	Display Frame 3
+511.7643 	EXP 	Display Frame 4
+511.8645 	EXP 	Display Frame 5
+511.9645 	EXP 	Display Frame 6
+512.0645 	EXP 	Display Frame 7
+512.1644 	EXP 	Display Frame 8
+512.2645 	EXP 	Display Frame 9
+512.3645 	DATA 	Keypress: equal
+512.3659 	EXP 	Display Frame 0
+512.4645 	EXP 	Display Frame 1
+512.5645 	EXP 	Display Frame 2
+512.6645 	EXP 	Display Frame 3
+512.7645 	EXP 	Display Frame 4
+512.8645 	EXP 	Display Frame 5
+512.9646 	EXP 	Display Frame 6
+513.0646 	EXP 	Display Frame 7
+513.1650 	EXP 	Display Frame 8
+513.2644 	EXP 	Display Frame 9
+513.3645 	DATA 	Keypress: equal
+513.3657 	EXP 	Display Frame 0
+513.3667 	EXP 	Display Fixation
+514.3637 	DATA 	Keypress: equal
+515.3637 	DATA 	Keypress: equal
+516.3634 	DATA 	Keypress: equal
+517.3638 	DATA 	Keypress: equal
+518.3635 	DATA 	Keypress: equal
+519.3635 	DATA 	Keypress: equal
+520.3637 	DATA 	Keypress: equal
+521.3636 	DATA 	Keypress: equal
+522.3637 	DATA 	Keypress: equal
+523.3638 	DATA 	Keypress: equal
+524.3636 	DATA 	Keypress: equal
+525.3639 	DATA 	Keypress: equal
+526.3636 	DATA 	Keypress: equal
+527.3636 	DATA 	Keypress: equal
+528.3638 	DATA 	Keypress: equal
+529.3636 	DATA 	Keypress: equal
+530.3636 	DATA 	Keypress: equal
+531.3636 	DATA 	Keypress: equal
+559.7496 	DATA 	Keypress: escape
+559.7596 	EXP 	topMsg: height = 0.1
+559.7596 	EXP 	topMsg: height = 0.1
+559.7596 	EXP 	topMsg: text = "Thank you very much! \n\nThat's it with the tapping"
+559.7596 	EXP 	bottomMsg: height = 0.1
+559.7596 	EXP 	bottomMsg: height = 0.1
+559.7596 	EXP 	bottomMsg: text = "Please relax for the ramaining time \n\n Press 'q' or 'escape' to end the session."
+559.7596 	EXP 	Display TheEnd
+560.2237 	DATA 	Keypress: escape
+560.3155 	EXP 	win: mouseVisible = True

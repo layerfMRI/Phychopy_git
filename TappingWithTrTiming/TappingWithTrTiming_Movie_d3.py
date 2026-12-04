@@ -29,9 +29,9 @@ params = {
     'nBlocks': 68,            # number of blocks in this session (number of on and off blocks)
     'condition': 'TapRight',
     'movieFolder': 'Images/', # relative path to tapping videos======
-    'blockDur_TRs':15,            # duration of each tapping block (in TRs)
-    'restDur_TRs':15,             # duration of each rest block (in TRs)
-    'tStartup_TRs': 4,            # pause time before starting first stimulus (in TRs)
+    'blockDur_TRs':10,            # duration of each tapping block (in TRs)
+    'restDur_TRs':10,             # duration of each rest block (in TRs)
+    'tStartup_TRs': 1,            # pause time before starting first stimulus (in TRs)
     'triggerKey': 'equal',   #equal      # key from scanner that says scan is starting
 # declare prompt and question files
     'skipPrompts': False,     # go right to the scanner-wait page

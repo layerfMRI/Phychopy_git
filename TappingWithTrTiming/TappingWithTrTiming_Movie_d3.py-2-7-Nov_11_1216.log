@@ -1,0 +1,512 @@
+1.0880 	WARNING 	We strongly recommend you activate the PTB sound engine in PsychoPy prefs as the preferred audio engine. Its timing is vastly superior. Your prefs are currently set to use ['sounddevice', 'PTB', 'pyo', 'pygame'] (in that order).
+49.6233 	INFO 	---START PARAMETERS---
+49.6233 	INFO 	filename: TappingWithTrTiming_Movie_d3.py-2-7-Nov_11_1216
+49.6234 	INFO 	subject: 2
+49.6234 	INFO 	session: 7
+49.6234 	INFO 	date: Nov_11_1216
+49.6234 	INFO 	blockDur_TRs: 4
+49.6234 	INFO 	condition: TapRight
+49.6235 	INFO 	fixCrossPos: [0, 0]
+49.6235 	INFO 	fixCrossSize: 100
+49.6235 	INFO 	fullScreen: True
+49.6235 	INFO 	movieFolder: Images/
+49.6235 	INFO 	movieSize: (1600, 1000)
+49.6235 	INFO 	nBlocks: 68
+49.6235 	INFO 	promptDir: Text/
+49.6235 	INFO 	restDur_TRs: 4
+49.6235 	INFO 	screenColor: (128, 128, 128)
+49.6235 	INFO 	screenToShow: 0
+49.6235 	INFO 	skipPrompts: False
+49.6235 	INFO 	tStartup_TRs: 1
+49.6235 	INFO 	textHeight: 40
+49.6235 	INFO 	triggerKey: equal
+49.6235 	INFO 	---END PARAMETERS---
+50.4203 	INFO 	Loaded monitor calibration from ['2022_03_25 08:03']
+51.5390 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+51.5417 	EXP 	Created win = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([128, 128, 128]), colorSpace='rgb255', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fbf51c74160>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x7fbf8131bca0>, multiSample=False, name='win', numSamples=2, pos=[0.0, 0.0], screen=0, size=array([1920, 1200]), stencilBits=0, stereo=False, units='deg', useFBO=False, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+51.5420 	EXP 	win: mouseVisible = True
+51.5477 	EXP 	Created fixCross = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=False, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0, fillColor=array([0, 0, 0]), fillColorSpace='rgb', fillRGB=array([0, 0, 0]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1., -1., -1.]), lineWidth=3.0, name='fixCross', opacity=0.5, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), units='pix', vertices=ndarray(...), win=Window(...), windingRule=None)
+51.5481 	WARNING 	TextStim.alignHoriz is deprecated. Use alignText and anchorHoriz attributes instead
+51.5749 	EXP 	Created topMsg = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='topMsg', opacity=1.0, ori=0.0, pos=array([0. , 0.5]), rgb=UNKNOWN, text='aaa', units='norm', win=Window(...), wrapWidth=1.5)
+51.5750 	WARNING 	TextStim.alignHoriz is deprecated. Use alignText and anchorHoriz attributes instead
+51.5770 	EXP 	Created bottomMsg = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='bottomMsg', opacity=1.0, ori=0.0, pos=array([ 0. , -0.5]), rgb=UNKNOWN, text='bbb', units='norm', win=Window(...), wrapWidth=1.5)
+51.6528 	EXP 	Created Movie Frame 0 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_0.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 0', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+51.7195 	EXP 	Created Movie Frame 1 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_1.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 1', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+51.7802 	EXP 	Created Movie Frame 2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_2.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 2', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+51.8396 	EXP 	Created Movie Frame 3 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_3.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 3', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+51.8979 	EXP 	Created Movie Frame 4 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_4.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 4', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+51.9588 	EXP 	Created Movie Frame 5 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_5.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 5', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+52.0173 	EXP 	Created Movie Frame 6 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_6.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 6', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+52.0752 	EXP 	Created Movie Frame 7 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_7.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 7', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+52.1331 	EXP 	Created Movie Frame 8 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_8.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 8', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+52.1917 	EXP 	Created Movie Frame 9 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, image='Images/right_9.png', interpolate=False, mask=None, maskParams=None, name='Movie Frame 9', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1600., 1000.]), texRes=128, units='pix', win=Window(...))
+52.1976 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=40.0, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([  0., 580.]), rgb=UNKNOWN, text='Tap along with the video.', units='pix', win=Window(...), wrapWidth=1600)
+52.2104 	WARNING 	t of last frame was 671.40ms (=1/1)
+52.2104 	EXP 	topMsg: height = 0.1
+52.2104 	EXP 	topMsg: height = 0.1
+52.2104 	EXP 	topMsg: text = 'You will see a movie of a finger tapping. When it is on the screen, try to BOTH hands to tap your fingers at the same times as the movie does. When the fixation cross appears, relax and stare at the cross.'
+52.2104 	EXP 	bottomMsg: height = 0.1
+52.2104 	EXP 	bottomMsg: height = 0.1
+52.2104 	EXP 	bottomMsg: text = 'The experiment will begin shortly'
+52.2104 	EXP 	Display Instructions1
+668.9219 	DATA 	Keypress: equal
+668.9296 	WARNING 	t of last frame was 616719.27ms (=1/0)
+668.9296 	EXP 	topMsg: height = 0.1
+668.9296 	EXP 	topMsg: height = 0.1
+668.9296 	EXP 	topMsg: text = "Please don't move..."
+668.9296 	EXP 	bottomMsg: height = 0.1
+668.9296 	EXP 	bottomMsg: height = 0.1
+668.9296 	EXP 	bottomMsg: text = ''
+668.9296 	EXP 	PleaseDontMove
+673.6330 	DATA 	Keypress: equal
+673.6377 	WARNING 	t of last frame was 4708.09ms (=1/0)
+673.6377 	EXP 	Display Fixation
+678.3439 	DATA 	Keypress: equal
+678.3442 	EXP 	---START EXPERIMENT---
+678.3506 	WARNING 	t of last frame was 4712.87ms (=1/0)
+678.3506 	EXP 	Display Fixation
+683.0571 	DATA 	Keypress: equal
+687.7709 	DATA 	Keypress: equal
+692.4841 	DATA 	Keypress: equal
+697.2006 	DATA 	Keypress: equal
+697.2049 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+697.3021 	EXP 	Display Frame 1
+697.4019 	EXP 	Display Frame 2
+697.5019 	EXP 	Display Frame 3
+697.6022 	EXP 	Display Frame 4
+697.7018 	EXP 	Display Frame 5
+697.8019 	EXP 	Display Frame 6
+697.9019 	EXP 	Display Frame 7
+698.0019 	EXP 	Display Frame 8
+698.1019 	EXP 	Display Frame 9
+698.2020 	EXP 	Display Frame 0
+698.3018 	EXP 	Display Frame 1
+698.4020 	EXP 	Display Frame 2
+698.5020 	EXP 	Display Frame 3
+698.6021 	EXP 	Display Frame 4
+698.7026 	EXP 	Display Frame 5
+698.8018 	EXP 	Display Frame 6
+698.9019 	EXP 	Display Frame 7
+699.0020 	EXP 	Display Frame 8
+699.1033 	EXP 	Display Frame 9
+699.2021 	EXP 	Display Frame 0
+699.3018 	EXP 	Display Frame 1
+699.4027 	EXP 	Display Frame 2
+699.5031 	EXP 	Display Frame 3
+699.6017 	EXP 	Display Frame 4
+699.7018 	EXP 	Display Frame 5
+699.8030 	EXP 	Display Frame 6
+699.9040 	EXP 	Display Frame 7
+700.0017 	EXP 	Display Frame 8
+700.1037 	EXP 	Display Frame 9
+700.2038 	EXP 	Display Frame 0
+700.3035 	EXP 	Display Frame 1
+700.4039 	EXP 	Display Frame 2
+700.5041 	EXP 	Display Frame 3
+700.6022 	EXP 	Display Frame 4
+700.7024 	EXP 	Display Frame 5
+700.8042 	EXP 	Display Frame 6
+700.9031 	EXP 	Display Frame 7
+701.0031 	EXP 	Display Frame 8
+701.1035 	EXP 	Display Frame 9
+701.2030 	EXP 	Display Frame 0
+701.3043 	EXP 	Display Frame 1
+701.4043 	EXP 	Display Frame 2
+701.5040 	EXP 	Display Frame 3
+701.6046 	EXP 	Display Frame 4
+701.7039 	EXP 	Display Frame 5
+701.8044 	EXP 	Display Frame 6
+701.9036 	EXP 	Display Frame 7
+702.0021 	DATA 	Keypress: equal
+702.0037 	EXP 	Display Frame 8
+702.1045 	EXP 	Display Frame 9
+702.2048 	EXP 	Display Frame 0
+702.3047 	EXP 	Display Frame 1
+702.4037 	EXP 	Display Frame 2
+702.5042 	EXP 	Display Frame 3
+702.6036 	EXP 	Display Frame 4
+702.7052 	EXP 	Display Frame 5
+702.8056 	EXP 	Display Frame 6
+702.9041 	EXP 	Display Frame 7
+703.0052 	EXP 	Display Frame 8
+703.1048 	EXP 	Display Frame 9
+703.2046 	EXP 	Display Frame 0
+703.3055 	EXP 	Display Frame 1
+703.4055 	EXP 	Display Frame 2
+703.5056 	EXP 	Display Frame 3
+703.6058 	EXP 	Display Frame 4
+703.7062 	EXP 	Display Frame 5
+703.8018 	EXP 	Display Frame 6
+703.9018 	EXP 	Display Frame 7
+704.0018 	EXP 	Display Frame 8
+704.1018 	EXP 	Display Frame 9
+704.2020 	EXP 	Display Frame 0
+704.3021 	EXP 	Display Frame 1
+704.4021 	EXP 	Display Frame 2
+704.5018 	EXP 	Display Frame 3
+704.6021 	EXP 	Display Frame 4
+704.7021 	EXP 	Display Frame 5
+704.8021 	EXP 	Display Frame 6
+704.9021 	EXP 	Display Frame 7
+705.0021 	EXP 	Display Frame 8
+705.1020 	EXP 	Display Frame 9
+705.2021 	EXP 	Display Frame 0
+705.3021 	EXP 	Display Frame 1
+705.4021 	EXP 	Display Frame 2
+705.5021 	EXP 	Display Frame 3
+705.6021 	EXP 	Display Frame 4
+705.7021 	EXP 	Display Frame 5
+705.8018 	EXP 	Display Frame 6
+705.9021 	EXP 	Display Frame 7
+706.0022 	EXP 	Display Frame 8
+706.1021 	EXP 	Display Frame 9
+706.2021 	EXP 	Display Frame 0
+706.3021 	EXP 	Display Frame 1
+706.4021 	EXP 	Display Frame 2
+706.5020 	EXP 	Display Frame 3
+706.6018 	EXP 	Display Frame 4
+706.7022 	DATA 	Keypress: equal
+706.7035 	EXP 	Display Frame 5
+706.8020 	EXP 	Display Frame 6
+706.9020 	EXP 	Display Frame 7
+707.0020 	EXP 	Display Frame 8
+707.1020 	EXP 	Display Frame 9
+707.2026 	EXP 	Display Frame 0
+707.3020 	EXP 	Display Frame 1
+707.4019 	EXP 	Display Frame 2
+707.5020 	EXP 	Display Frame 3
+707.6019 	EXP 	Display Frame 4
+707.7020 	EXP 	Display Frame 5
+707.8020 	EXP 	Display Frame 6
+707.9021 	EXP 	Display Frame 7
+708.0020 	EXP 	Display Frame 8
+708.1025 	EXP 	Display Frame 9
+708.2017 	EXP 	Display Frame 0
+708.3020 	EXP 	Display Frame 1
+708.4020 	EXP 	Display Frame 2
+708.5023 	EXP 	Display Frame 3
+708.6020 	EXP 	Display Frame 4
+708.7020 	EXP 	Display Frame 5
+708.8021 	EXP 	Display Frame 6
+708.9021 	EXP 	Display Frame 7
+709.0021 	EXP 	Display Frame 8
+709.1021 	EXP 	Display Frame 9
+709.2021 	EXP 	Display Frame 0
+709.3020 	EXP 	Display Frame 1
+709.4020 	EXP 	Display Frame 2
+709.5021 	EXP 	Display Frame 3
+709.6021 	EXP 	Display Frame 4
+709.7021 	EXP 	Display Frame 5
+709.8021 	EXP 	Display Frame 6
+709.9021 	EXP 	Display Frame 7
+710.0021 	EXP 	Display Frame 8
+710.1021 	EXP 	Display Frame 9
+710.2022 	EXP 	Display Frame 0
+710.3023 	EXP 	Display Frame 1
+710.4021 	EXP 	Display Frame 2
+710.5020 	EXP 	Display Frame 3
+710.6020 	EXP 	Display Frame 4
+710.7020 	EXP 	Display Frame 5
+710.8020 	EXP 	Display Frame 6
+710.9020 	EXP 	Display Frame 7
+711.0020 	EXP 	Display Frame 8
+711.1020 	EXP 	Display Frame 9
+711.2020 	EXP 	Display Frame 0
+711.3019 	EXP 	Display Frame 1
+711.4023 	DATA 	Keypress: equal
+711.4036 	EXP 	Display Frame 2
+711.5018 	EXP 	Display Frame 3
+711.6019 	EXP 	Display Frame 4
+711.7019 	EXP 	Display Frame 5
+711.8021 	EXP 	Display Frame 6
+711.9018 	EXP 	Display Frame 7
+712.0020 	EXP 	Display Frame 8
+712.1018 	EXP 	Display Frame 9
+712.2020 	EXP 	Display Frame 0
+712.3019 	EXP 	Display Frame 1
+712.4020 	EXP 	Display Frame 2
+712.5020 	EXP 	Display Frame 3
+712.6020 	EXP 	Display Frame 4
+712.7020 	EXP 	Display Frame 5
+712.8018 	EXP 	Display Frame 6
+712.9020 	EXP 	Display Frame 7
+713.0020 	EXP 	Display Frame 8
+713.1020 	EXP 	Display Frame 9
+713.2020 	EXP 	Display Frame 0
+713.3021 	EXP 	Display Frame 1
+713.4020 	EXP 	Display Frame 2
+713.5027 	EXP 	Display Frame 3
+713.6020 	EXP 	Display Frame 4
+713.7018 	EXP 	Display Frame 5
+713.8019 	EXP 	Display Frame 6
+713.9019 	EXP 	Display Frame 7
+714.0019 	EXP 	Display Frame 8
+714.1020 	EXP 	Display Frame 9
+714.2019 	EXP 	Display Frame 0
+714.3021 	EXP 	Display Frame 1
+714.4021 	EXP 	Display Frame 2
+714.5020 	EXP 	Display Frame 3
+714.6021 	EXP 	Display Frame 4
+714.7020 	EXP 	Display Frame 5
+714.8020 	EXP 	Display Frame 6
+714.9020 	EXP 	Display Frame 7
+715.0020 	EXP 	Display Frame 8
+715.1020 	EXP 	Display Frame 9
+715.2020 	EXP 	Display Frame 0
+715.3020 	EXP 	Display Frame 1
+715.4020 	EXP 	Display Frame 2
+715.5020 	EXP 	Display Frame 3
+715.6018 	EXP 	Display Frame 4
+715.7019 	EXP 	Display Frame 5
+715.8020 	EXP 	Display Frame 6
+715.9018 	EXP 	Display Frame 7
+716.0020 	EXP 	Display Frame 8
+716.1021 	EXP 	Display Frame 9
+716.2020 	EXP 	Display Frame 0
+716.3018 	EXP 	Display Frame 1
+716.4020 	EXP 	Display Frame 2
+716.5017 	EXP 	Display Frame 3
+716.6020 	EXP 	Display Frame 4
+716.7018 	EXP 	Display Frame 5
+716.8020 	EXP 	Display Frame 6
+716.9018 	EXP 	Display Frame 7
+717.0018 	EXP 	Display Frame 8
+717.1017 	EXP 	Display Frame 9
+717.2019 	EXP 	Display Frame 0
+717.3017 	EXP 	Display Frame 1
+717.4021 	EXP 	Display Frame 2
+717.5018 	EXP 	Display Frame 3
+717.6018 	EXP 	Display Frame 4
+717.7019 	EXP 	Display Frame 5
+717.8020 	EXP 	Display Frame 6
+717.9018 	EXP 	Display Frame 7
+718.0018 	EXP 	Display Frame 8
+718.1018 	EXP 	Display Frame 9
+718.2019 	EXP 	Display Frame 0
+718.3018 	EXP 	Display Frame 1
+718.4020 	EXP 	Display Frame 2
+718.5021 	EXP 	Display Frame 3
+718.6018 	EXP 	Display Frame 4
+718.7020 	EXP 	Display Frame 5
+718.8030 	EXP 	Display Frame 6
+718.9019 	EXP 	Display Frame 7
+719.0020 	EXP 	Display Frame 8
+719.1030 	EXP 	Display Frame 9
+719.2018 	EXP 	Display Frame 0
+719.3019 	EXP 	Display Frame 1
+719.4023 	EXP 	Display Frame 2
+719.5030 	EXP 	Display Frame 3
+719.6026 	EXP 	Display Frame 4
+719.7017 	EXP 	Display Frame 5
+719.8020 	EXP 	Display Frame 6
+719.9034 	EXP 	Display Frame 7
+720.0033 	EXP 	Display Frame 8
+720.1036 	EXP 	Display Frame 9
+720.2020 	EXP 	Display Frame 0
+720.3044 	EXP 	Display Frame 1
+720.4037 	EXP 	Display Frame 2
+720.5040 	EXP 	Display Frame 3
+720.6032 	EXP 	Display Frame 4
+720.7038 	EXP 	Display Frame 5
+720.8026 	EXP 	Display Frame 6
+720.9043 	EXP 	Display Frame 7
+721.0045 	EXP 	Display Frame 8
+721.1044 	EXP 	Display Frame 9
+721.2030 	EXP 	Display Frame 0
+721.3043 	EXP 	Display Frame 1
+721.4045 	EXP 	Display Frame 2
+721.5045 	EXP 	Display Frame 3
+721.6042 	EXP 	Display Frame 4
+721.7033 	EXP 	Display Frame 5
+721.8047 	EXP 	Display Frame 6
+721.9050 	EXP 	Display Frame 7
+722.0044 	EXP 	Display Frame 8
+722.1042 	EXP 	Display Frame 9
+722.2049 	EXP 	Display Frame 0
+722.3047 	EXP 	Display Frame 1
+722.4045 	EXP 	Display Frame 2
+722.5048 	EXP 	Display Frame 3
+722.6051 	EXP 	Display Frame 4
+722.7046 	EXP 	Display Frame 5
+722.8048 	EXP 	Display Frame 6
+722.9051 	EXP 	Display Frame 7
+723.0041 	EXP 	Display Frame 8
+723.1057 	EXP 	Display Frame 9
+723.2054 	EXP 	Display Frame 0
+723.3057 	EXP 	Display Frame 1
+723.4054 	EXP 	Display Frame 2
+723.5061 	EXP 	Display Frame 3
+723.6059 	EXP 	Display Frame 4
+723.7018 	EXP 	Display Frame 5
+723.8020 	EXP 	Display Frame 6
+723.9019 	EXP 	Display Frame 7
+724.0018 	EXP 	Display Frame 8
+724.1021 	EXP 	Display Frame 9
+724.2018 	EXP 	Display Frame 0
+724.3020 	EXP 	Display Frame 1
+724.4019 	EXP 	Display Frame 2
+724.5020 	EXP 	Display Frame 3
+724.6019 	EXP 	Display Frame 4
+724.7018 	EXP 	Display Frame 5
+724.8021 	EXP 	Display Frame 6
+724.9019 	EXP 	Display Frame 7
+725.0021 	EXP 	Display Frame 8
+725.1020 	EXP 	Display Frame 9
+725.2021 	EXP 	Display Frame 0
+725.3020 	EXP 	Display Frame 1
+725.4018 	EXP 	Display Frame 2
+725.5020 	EXP 	Display Frame 3
+725.6021 	EXP 	Display Frame 4
+725.7021 	EXP 	Display Frame 5
+725.8018 	EXP 	Display Frame 6
+725.9021 	EXP 	Display Frame 7
+726.0021 	EXP 	Display Frame 8
+726.1022 	EXP 	Display Frame 9
+726.2023 	EXP 	Display Frame 0
+726.3018 	EXP 	Display Frame 1
+726.4020 	EXP 	Display Frame 2
+726.5020 	EXP 	Display Frame 3
+726.6020 	EXP 	Display Frame 4
+726.7021 	EXP 	Display Frame 5
+726.8019 	EXP 	Display Frame 6
+726.9022 	EXP 	Display Frame 7
+727.0021 	EXP 	Display Frame 8
+727.1021 	EXP 	Display Frame 9
+727.2020 	EXP 	Display Frame 0
+727.3018 	EXP 	Display Frame 1
+727.4020 	EXP 	Display Frame 2
+727.5021 	EXP 	Display Frame 3
+727.6021 	EXP 	Display Frame 4
+727.7021 	EXP 	Display Frame 5
+727.8021 	EXP 	Display Frame 6
+727.9021 	EXP 	Display Frame 7
+728.0021 	EXP 	Display Frame 8
+728.1021 	EXP 	Display Frame 9
+728.2018 	EXP 	Display Frame 0
+728.3021 	EXP 	Display Frame 1
+728.4021 	EXP 	Display Frame 2
+728.5021 	EXP 	Display Frame 3
+728.6021 	EXP 	Display Frame 4
+728.7021 	EXP 	Display Frame 5
+728.8021 	EXP 	Display Frame 6
+728.9021 	EXP 	Display Frame 7
+729.0022 	EXP 	Display Frame 8
+729.1021 	EXP 	Display Frame 9
+729.2026 	EXP 	Display Frame 0
+729.3020 	EXP 	Display Frame 1
+729.4020 	EXP 	Display Frame 2
+729.5020 	EXP 	Display Frame 3
+729.6019 	EXP 	Display Frame 4
+729.7018 	EXP 	Display Frame 5
+729.8020 	EXP 	Display Frame 6
+729.9020 	EXP 	Display Frame 7
+730.0018 	EXP 	Display Frame 8
+730.1021 	EXP 	Display Frame 9
+730.2021 	EXP 	Display Frame 0
+730.3019 	EXP 	Display Frame 1
+730.4018 	EXP 	Display Frame 2
+730.5021 	EXP 	Display Frame 3
+730.6020 	EXP 	Display Frame 4
+730.7020 	EXP 	Display Frame 5
+730.8020 	EXP 	Display Frame 6
+730.9020 	EXP 	Display Frame 7
+731.0022 	EXP 	Display Frame 8
+731.1019 	EXP 	Display Frame 9
+731.2020 	EXP 	Display Frame 0
+731.3020 	EXP 	Display Frame 1
+731.4020 	EXP 	Display Frame 2
+731.5020 	EXP 	Display Frame 3
+731.6021 	EXP 	Display Frame 4
+731.7021 	EXP 	Display Frame 5
+731.8021 	EXP 	Display Frame 6
+731.9021 	EXP 	Display Frame 7
+732.0027 	EXP 	Display Frame 8
+732.1020 	EXP 	Display Frame 9
+732.2019 	EXP 	Display Frame 0
+732.3018 	EXP 	Display Frame 1
+732.4020 	EXP 	Display Frame 2
+732.5019 	EXP 	Display Frame 3
+732.6020 	EXP 	Display Frame 4
+732.7020 	EXP 	Display Frame 5
+732.8020 	EXP 	Display Frame 6
+732.9020 	EXP 	Display Frame 7
+733.0020 	EXP 	Display Frame 8
+733.1018 	EXP 	Display Frame 9
+733.2020 	EXP 	Display Frame 0
+733.3021 	EXP 	Display Frame 1
+733.4020 	EXP 	Display Frame 2
+733.5020 	EXP 	Display Frame 3
+733.6020 	EXP 	Display Frame 4
+733.7017 	EXP 	Display Frame 5
+733.8020 	EXP 	Display Frame 6
+733.9020 	EXP 	Display Frame 7
+734.0020 	EXP 	Display Frame 8
+734.1020 	EXP 	Display Frame 9
+734.2020 	EXP 	Display Frame 0
+734.3020 	EXP 	Display Frame 1
+734.4020 	EXP 	Display Frame 2
+734.5019 	EXP 	Display Frame 3
+734.6020 	EXP 	Display Frame 4
+734.7021 	EXP 	Display Frame 5
+734.8020 	EXP 	Display Frame 6
+734.9018 	EXP 	Display Frame 7
+735.0019 	EXP 	Display Frame 8
+735.1018 	EXP 	Display Frame 9
+735.2019 	EXP 	Display Frame 0
+735.3020 	EXP 	Display Frame 1
+735.4020 	EXP 	Display Frame 2
+735.5020 	EXP 	Display Frame 3
+735.6020 	EXP 	Display Frame 4
+735.7018 	EXP 	Display Frame 5
+735.8021 	EXP 	Display Frame 6
+735.9020 	EXP 	Display Frame 7
+736.0020 	EXP 	Display Frame 8
+736.1020 	EXP 	Display Frame 9
+736.2020 	EXP 	Display Frame 0
+736.3020 	EXP 	Display Frame 1
+736.4018 	EXP 	Display Frame 2
+736.5018 	EXP 	Display Frame 3
+736.6018 	EXP 	Display Frame 4
+736.7018 	EXP 	Display Frame 5
+736.8020 	EXP 	Display Frame 6
+736.9018 	EXP 	Display Frame 7
+737.0020 	EXP 	Display Frame 8
+737.1020 	EXP 	Display Frame 9
+737.2019 	EXP 	Display Frame 0
+737.3018 	EXP 	Display Frame 1
+737.4018 	EXP 	Display Frame 2
+737.5020 	EXP 	Display Frame 3
+737.6020 	EXP 	Display Frame 4
+737.7018 	EXP 	Display Frame 5
+737.8017 	EXP 	Display Frame 6
+737.9019 	EXP 	Display Frame 7
+738.0018 	EXP 	Display Frame 8
+738.1018 	EXP 	Display Frame 9
+738.2017 	EXP 	Display Frame 0
+738.3027 	EXP 	Display Frame 1
+738.4018 	EXP 	Display Frame 2
+738.5019 	EXP 	Display Frame 3
+738.6017 	DATA 	Mouse: Left button down, pos=(833,694)
+738.6020 	DATA 	Mouse:  Left button up, pos=(833,694)
+738.6029 	EXP 	Display Frame 4
+738.7014 	DATA 	Mouse: Left button down, pos=(833,694)
+738.7023 	EXP 	Display Frame 5
+738.8014 	DATA 	Mouse:  Left button up, pos=(833,697)
+738.8022 	EXP 	Display Frame 6
+738.9019 	EXP 	Display Frame 7
+739.0019 	EXP 	Display Frame 8
+739.1029 	EXP 	Display Frame 9
+739.2023 	DATA 	Keypress: escape
+739.2030 	EXP 	Display Frame 0
+739.2146 	EXP 	topMsg: height = 0.1
+739.2146 	EXP 	topMsg: height = 0.1
+739.2146 	EXP 	topMsg: text = "Thank you very much! \n\nThat's it with the tapping"
+739.2146 	EXP 	bottomMsg: height = 0.1
+739.2146 	EXP 	bottomMsg: height = 0.1
+739.2146 	EXP 	bottomMsg: text = "Please relax for the ramaining time \n\n Press 'q' or 'escape' to end the session."
+739.2146 	EXP 	Display TheEnd
+739.3094 	DATA 	Keypress: escape
+739.3984 	EXP 	win: mouseVisible = True
