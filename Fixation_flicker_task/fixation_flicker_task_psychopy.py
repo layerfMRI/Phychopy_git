@@ -15,27 +15,30 @@ Blocks switch every N volumes (default 10 TRs). By default the run starts with
 a rest block. The attention task continues unchanged through both conditions.
 
 Run flow
-  1. Dialog: participant, run, seed, duration, TR, volumes per block, ...
+  1. Dialog: participant, run, seed, duration, volumes per block, ...
   2. Instruction screen; the task waits for the first scanner trigger ('=').
   3. Fixation task + flicker blocks (block timing is counted in scanner triggers).
-  4. Summary screen (hit rate, mean / median delay) - press any key to close.
+  4. Summary screen (hit rate, mean / median delay, trigger intervals) - press
+     any key to close.
 
-Block timing / missing triggers
-  Blocks are counted in received triggers, so they stay locked to the scanner
-  even if the entered TR is slightly off. If no trigger arrives for 1.5 x TR the
-  missing volume is filled in at (previous volume + TR) so the block design
-  does not stall; filled-in volumes are flagged in the _volumes.tsv file.
+Block timing
+  Blocks are counted purely in received triggers - no TR is assumed, so TRs
+  may vary in duration. Every trigger must arrive: a missed trigger shifts all
+  later blocks by one volume. The intervals between consecutive triggers
+  (mean, SD, min, max) are shown on the summary screen as a check.
 
 Outputs (data/ folder)
   sub-<id>_run-<n>_<date>_events.tsv     one row per colour change (onset, colour,
                                          RT, hit) - BIDS-style events file
   sub-<id>_run-<n>_<date>_blocks.tsv     one row per flicker/rest block - BIDS-style
                                          events file for the GLM
-  sub-<id>_run-<n>_<date>_volumes.tsv    time of every volume (trigger / filled in)
+  sub-<id>_run-<n>_<date>_volumes.tsv    time of every trigger and the interval to
+                                         the previous one
   sub-<id>_run-<n>_<date>_presses.tsv    every button press (time, key, which
                                          change it was assigned to / false alarm)
   sub-<id>_run-<n>_<date>_summary.tsv    hit rate, mean/median RT, false alarms,
-                                         volumes, actual flicker rate, dropped frames
+                                         volumes, trigger intervals, actual flicker
+                                         rate, dropped frames
   All onsets are in seconds relative to the first scanner trigger.
 
 Keys: scanner trigger '=' ('equal'), responses '1','2','3','4' from the button
@@ -72,14 +75,12 @@ RT_MIN = 0.15             # presses faster than this after a change are anticipa
 RT_MAX = 2.0              # presses later than this (or after the next change) don't count
 
 # Retinal stimulation (block design, locked to scanner volumes)
-TR = 2.0                  # s - only used to detect / fill in missing triggers
 VOLUMES_PER_BLOCK = 10    # flicker and rest blocks are each this many volumes long
 START_WITH = "rest"       # first block: "rest" or "flicker"
 FLICKER_HZ = 10.0         # full bright+dim cycles per second
 BRIGHT_LEVEL = 0.80       # flicker: bright phase (fraction of max)
 DIM_LEVEL = 0.20          # flicker: dim phase, and the whole rest block
 DISPLAY_GAMMA = 1.0       # 1.0: levels are pixel values. e.g. 2.2: levels are luminance
-MISSED_TRIGGER_FACTOR = 1.5   # fill in a volume if no trigger for this many TRs
 
 # Colours (RGB 0-255).
 GRID_RATIO = 140 / 190    # grid lines are this fraction of the background brightness
@@ -192,29 +193,20 @@ def flicker_is_bright(frame_in_block, n_cycle):
     return frame_in_block % n_cycle < (n_cycle + 1) // 2
 
 
-def add_trigger(vol_times, vol_filled, t, tr):
+def trigger_intervals(vol_times):
     """
-    Register a scanner trigger at time t. If the last volume was filled in
-    (missed trigger) and this trigger is within 0.5 TR of it, the trigger is
-    that volume arriving late: replace instead of counting a new volume.
-    Returns True if a new volume was added.
+    Intervals (s) between consecutive triggers, and their summary.
+    The first trigger (volume 1) is only known to within one frame - it ends the
+    wait screen and defines t = 0 - so intervals start from volume 2 -> 3.
     """
-    if vol_filled and vol_filled[-1] and abs(t - vol_times[-1]) < 0.5 * tr:
-        vol_times[-1], vol_filled[-1] = t, False
-        return False
-    vol_times.append(t)
-    vol_filled.append(False)
-    return True
-
-
-def fill_missing_volumes(vol_times, vol_filled, now, tr, factor=MISSED_TRIGGER_FACTOR):
-    """Add volumes at previous + TR while no trigger has arrived for factor x TR."""
-    n = 0
-    while now - vol_times[-1] > factor * tr:
-        vol_times.append(vol_times[-1] + tr)
-        vol_filled.append(True)
-        n += 1
-    return n
+    iv = [b - a for a, b in zip(vol_times[1:], vol_times[2:])]
+    return iv, {
+        "n_intervals": len(iv),
+        "tr_mean": statistics.mean(iv) if iv else float("nan"),
+        "tr_sd": statistics.stdev(iv) if len(iv) > 1 else float("nan"),
+        "tr_min": min(iv) if iv else float("nan"),
+        "tr_max": max(iv) if iv else float("nan"),
+    }
 
 
 # ----------------------------------------------------------------------------
@@ -226,17 +218,16 @@ def run_task():
 
     # --- session info ---
     info = {"participant": "", "run": "1", "seed": "42", "duration (s)": str(DURATION),
-            "TR (s)": str(TR), "volumes per block": str(VOLUMES_PER_BLOCK),
+            "volumes per block": str(VOLUMES_PER_BLOCK),
             "start with": ["rest", "flicker"] if START_WITH == "rest" else ["flicker", "rest"],
             "fullscreen": True}
     dlg = gui.DlgFromDict(info, title="Fixation task + retinal flicker",
-                          order=["participant", "run", "seed", "duration (s)", "TR (s)",
+                          order=["participant", "run", "seed", "duration (s)",
                                  "volumes per block", "start with", "fullscreen"])
     if not dlg.OK:
         core.quit()
     duration = float(info["duration (s)"])
     seed = int(info["seed"])
-    tr = float(info["TR (s)"])
     vols_per_block = int(info["volumes per block"])
     start_with = info["start with"]
     sched = make_schedule(duration, MIN_INTERVAL, MAX_INTERVAL, DOT_COLOURS, seed)
@@ -321,7 +312,7 @@ def run_task():
     # --- run ---
     # The first trigger is volume 1 at t = 0. The clock is reset on the flip that
     # shows the first frame (within one frame of the trigger).
-    vol_times, vol_filled = [0.0], [False]
+    vol_times = [0.0]
     block_idx = 0
     flicker = block_is_flicker(0, vols_per_block, start_with)
     blocks = []                  # [onset (flip time), trial_type, first volume (0-based)]
@@ -358,14 +349,12 @@ def run_task():
             if k.name == QUIT_KEY:
                 aborted = True
             elif k.name == TRIGGER_KEY:
-                add_trigger(vol_times, vol_filled, k.rt, tr)
+                vol_times.append(k.rt)
+                logging.exp("trigger {}".format(len(vol_times)))
             else:
                 presses.append((k.rt, k.name))
         if aborted:
             break
-        if fill_missing_volumes(vol_times, vol_filled, t, tr):
-            logging.warning("missing trigger(s): now {} volumes (filled in at TR = {} s)".format(
-                len(vol_times), tr))
 
         # --- block design: one block every vols_per_block volumes ---
         new_block = (len(vol_times) - 1) // vols_per_block
@@ -398,10 +387,11 @@ def run_task():
     change_onsets = actual_onsets[1:]                 # first colour at t=0 is not a change
     rts, assignment = score(change_onsets, [p[0] for p in presses])
     summ = summarise(rts, assignment)
+    intervals, tr_summ = trigger_intervals(vol_times)
     summ.update({"participant": info["participant"], "run": info["run"], "seed": seed,
-                 "aborted": aborted, "n_volumes": len(vol_times),
-                 "n_filled_volumes": sum(vol_filled), "tr": tr,
-                 "volumes_per_block": vols_per_block, "start_with": start_with,
+                 "aborted": aborted, "n_volumes": len(vol_times)})
+    summ.update(tr_summ)
+    summ.update({"volumes_per_block": vols_per_block, "start_with": start_with,
                  "n_flicker_blocks": sum(b[1] == "flicker" for b in blocks),
                  "n_rest_blocks": sum(b[1] == "rest" for b in blocks),
                  "flicker_hz": round(flicker_hz, 3), "dim_rgb255": dim_rgb[0],
@@ -433,9 +423,10 @@ def run_task():
 
     with open(base + "_volumes.tsv", "w", newline="") as f:
         w = csv.writer(f, delimiter="\t")
-        w.writerow(["volume", "onset", "source", "condition"])
-        for i, (vt, filled) in enumerate(zip(vol_times, vol_filled)):
-            w.writerow([i + 1, "{:.4f}".format(vt), "filled_in" if filled else "trigger",
+        w.writerow(["volume", "onset", "interval", "condition"])
+        for i, vt in enumerate(vol_times):
+            iv = "{:.4f}".format(vt - vol_times[i - 1]) if i >= 2 else "n/a"   # see trigger_intervals()
+            w.writerow([i + 1, "{:.4f}".format(vt), iv,
                         "flicker" if block_is_flicker(i, vols_per_block, start_with) else "rest"])
 
     with open(base + "_presses.tsv", "w", newline="") as f:
@@ -452,6 +443,9 @@ def run_task():
     # --- feedback screen ---
     def ms(x):
         return "n/a" if x != x else "{:.0f} ms".format(x * 1000)
+
+    def sec(x):
+        return "n/a" if x != x else "{:.4f} s".format(x)
     report = ("Run finished{}\n\n"
               "Colour changes: {n_changes}\n"
               "Detected: {n_hits}  ({hr:.0f} %)\n"
@@ -459,12 +453,15 @@ def run_task():
               "False alarms: {n_false_alarms}\n\n"
               "Average delay: {mean}\n"
               "Median delay: {median}\n\n"
-              "Volumes: {n_volumes} ({n_filled_volumes} filled in)\n"
+              "Volumes (triggers): {n_volumes}\n"
+              "Trigger interval: mean {tr_mean_s}, SD {tr_sd_s}\n"
+              "    (min {tr_min_s}, max {tr_max_s}, n = {n_intervals})\n"
               "Blocks: {n_flicker_blocks} flicker / {n_rest_blocks} rest, flicker {flicker_hz:.2f} Hz\n"
               "Dropped frames: {n_dropped_frames}\n\n"
               "Press any key to close.").format(
         " (aborted)" if aborted else "", hr=100 * summ["hit_rate"] if summ["n_changes"] else 0,
-        mean=ms(summ["mean_rt"]), median=ms(summ["median_rt"]), **summ)
+        mean=ms(summ["mean_rt"]), median=ms(summ["median_rt"]),
+        **{k + "_s": sec(summ[k]) for k in ("tr_mean", "tr_sd", "tr_min", "tr_max")}, **summ)
     print(report)
     msg.text = report
     msg.draw()
